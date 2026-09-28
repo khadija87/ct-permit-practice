@@ -265,7 +265,7 @@ function showStart(){
     <div class="resume">
       <div>
         <div class="rt">Unfinished session found</div>
-        <div class="rd">${saved.mode==='test'?'Real test':'Study mode'} &middot; you stopped at question ${saved.idx+1} of ${saved.deck.length}</div>
+        <div class="rd">${saved.mode==='test'?'Manual-based test':'Study mode'} &middot; you stopped at question ${saved.idx+1} of ${saved.deck.length}</div>
       </div>
       <div class="ractions">
         <button class="btn" id="resumeBtn">Resume &rarr;</button>
@@ -285,8 +285,8 @@ function showStart(){
     </div>
     <div class="modes">
       <button class="mode" id="startTest">
-        <span class="mtitle">Real test</span>
-        <span class="mdesc">${TEST_SIZE} random questions in random order, options shuffled &mdash; just like the real DMV knowledge test. Pass at ${PASS_NEEDED} correct.</span>
+        <span class="mtitle">Manual-Based Test</span>
+        <span class="mdesc">${TEST_SIZE} random questions with shuffled answer choices, scored in the same ${TEST_SIZE}-question/${PASS_NEEDED}-to-pass format as Connecticut's knowledge test &mdash; based on the Driver's Manual, not an actual DMV test.</span>
         <span class="go">Start test &rarr;</span>
       </button>
       <button class="mode" id="startStudy">
@@ -314,7 +314,7 @@ function begin(m){
   }
   idx = 0; nCorrect = 0; nWrong = 0; missed = [];
   $('topbar').hidden = false;
-  $('modeLabel').textContent = m==='test' ? `Real test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
+  $('modeLabel').textContent = m==='test' ? `Manual-based test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
   updateBar();
   showQuestion();
   window.scrollTo(0,0);
@@ -336,7 +336,7 @@ function resume(saved){
     return {q: Object.assign({}, base, {options:m.options, correct:m.correct}), chosen:m.chosen};
   }).filter(Boolean);
   $('topbar').hidden = false;
-  $('modeLabel').textContent = mode==='test' ? `Real test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
+  $('modeLabel').textContent = mode==='test' ? `Manual-based test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
   showQuestion();
   window.scrollTo(0,0);
 }
@@ -439,9 +439,9 @@ function showResults(){
   const passed = mode==='test' ? nCorrect >= PASS_NEEDED : pct >= 80;
   const label = mode==='test' ? (passed?'You passed':'Not yet') : 'Study session complete';
   const note = mode==='test'
-    ? (passed ? `You&rsquo;d pass the real thing: Connecticut requires ${PASS_NEEDED} of ${TEST_SIZE}. Take it a few more times until passing feels routine.`
+    ? (passed ? `Connecticut's actual knowledge test uses this same ${PASS_NEEDED}-of-${TEST_SIZE} passing bar. Take it a few more times until passing feels routine.`
               : `Connecticut requires ${PASS_NEEDED} of ${TEST_SIZE} (80%). Review your misses below, then take another test.`)
-    : `Across the full bank you scored ${pct}%. The real test samples ${TEST_SIZE} questions like these; you pass at 80%.`;
+    : `Across the full bank you scored ${pct}%. Connecticut's actual knowledge test samples ${TEST_SIZE} questions in this same format; you pass at 80%.`;
   screen.innerHTML = `
   <div class="result">
     <div class="passband ${mode==='test' ? (passed?'pass':'fail') : (pct>=80?'pass':'fail')}">

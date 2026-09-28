@@ -130,7 +130,7 @@ Use as a starting point; store character limits and guidelines change, so double
 
 > Get ready for the Connecticut learner's permit knowledge test with 148 original practice questions written directly from the official Connecticut Driver's Manual.
 >
-> • Real Test mode: 25 random questions with shuffled answer choices, scored exactly like the DMV's knowledge test — you pass at 20 correct (80%), same as the real thing.
+> • Manual-Based Test mode: 25 random questions with shuffled answer choices, scored in the same 20-of-25 (80%) format as Connecticut's actual knowledge test.
 > • Study mode: work through the entire question bank at your own pace, with an explanation and the manual page cited for every answer.
 > • Illustrated road-sign and signal questions, drawn to match standard sign shapes and colors.
 > • Works fully offline once loaded — study on the bus, in a waiting room, anywhere.
