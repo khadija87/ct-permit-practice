@@ -1,0 +1,2397 @@
+[
+ {
+  "n": 1,
+  "question": "To apply for a Connecticut learner's permit, an applicant must be at least what age?",
+  "options": {
+   "A": "15",
+   "B": "16",
+   "C": "17",
+   "D": "18"
+  },
+  "correct": "B",
+  "explanation": "You must be at least 16 years old to apply for a Connecticut learner's permit.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 4
+  }
+ },
+ {
+  "n": 2,
+  "question": "What two tests must you pass to obtain a Connecticut learner's permit?",
+  "options": {
+   "A": "A vision test and a 25-question knowledge test",
+   "B": "A road test and a written essay",
+   "C": "A hearing test and a reaction-time test",
+   "D": "A parallel-parking test and a vision test"
+  },
+  "correct": "A",
+  "explanation": "You must pass both a vision test and a 25-question knowledge test to obtain a learner's permit.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 4
+  }
+ },
+ {
+  "n": 3,
+  "question": "A Connecticut learner's permit expires when you get your license or how long after it is issued, whichever comes first?",
+  "options": {
+   "A": "6 months",
+   "B": "1 year",
+   "C": "2 years",
+   "D": "5 years"
+  },
+  "correct": "C",
+  "explanation": "The permit is valid until you get your driver's license or for 2 years from the date it was issued, whichever happens first.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 4
+  }
+ },
+ {
+  "n": 4,
+  "question": "How many questions are on the Connecticut learner's permit knowledge test, and how many must you answer correctly to pass?",
+  "options": {
+   "A": "20 questions, need 15 correct",
+   "B": "25 questions, need 20 correct",
+   "C": "30 questions, need 24 correct",
+   "D": "40 questions, need 30 correct"
+  },
+  "correct": "B",
+  "explanation": "The knowledge test consists of 25 questions, and you need 20 correct answers to pass.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 5
+  }
+ },
+ {
+  "n": 5,
+  "question": "What is the minimum vision requirement to qualify for any class of Connecticut driver's license?",
+  "options": {
+   "A": "20/20 in both eyes",
+   "B": "20/40 with or without glasses or contacts",
+   "C": "20/60 in the better eye only",
+   "D": "There is no minimum vision requirement"
+  },
+  "correct": "B",
+  "explanation": "The minimum vision requirement for all license classes is at least 20/40, with or without glasses or contact lenses.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 5
+  }
+ },
+ {
+  "n": 6,
+  "question": "A 16- or 17-year-old learner's permit holder may only be accompanied in the vehicle by which of these?",
+  "options": {
+   "A": "Any friend with a valid license",
+   "B": "A licensed driving instructor, or a person at least 20 years old who has held a license 4+ consecutive years without suspension",
+   "C": "Anyone as long as they wear a seatbelt",
+   "D": "No passengers are ever allowed"
+  },
+  "correct": "B",
+  "explanation": "For the entire time a 16- or 17-year-old holds a learner's permit, passengers are limited to a licensed driving instructor or a qualified trainer who is at least 20 years old and has held a license for 4 or more consecutive years without suspension.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 5
+  }
+ },
+ {
+  "n": 7,
+  "question": "A driver's license applicant who is 18 years of age or older must hold a learner's permit for at least how many days before taking the road test?",
+  "options": {
+   "A": "30 days",
+   "B": "60 days",
+   "C": "90 days",
+   "D": "120 days"
+  },
+  "correct": "C",
+  "explanation": "Applicants 18 or older must obtain and hold a learner's permit for at least 90 days prior to taking the road test.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 7
+  }
+ },
+ {
+  "n": 8,
+  "question": "All 16- and 17-year-old license applicants must complete at least how many hours of behind-the-wheel, on-the-road training?",
+  "options": {
+   "A": "10 hours",
+   "B": "20 hours",
+   "C": "40 hours",
+   "D": "100 hours"
+  },
+  "correct": "C",
+  "explanation": "All 16- and 17-year-old applicants must complete at least 40 hours of behind-the-wheel training, through professional instruction, home training, or a combination.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 7
+  }
+ },
+ {
+  "n": 9,
+  "question": "A parent or legal guardian of a 16- or 17-year-old learner's permit holder is required to complete how much instruction on teen driving laws and dangers?",
+  "options": {
+   "A": "No instruction is required",
+   "B": "1 hour",
+   "C": "2 hours",
+   "D": "8 hours"
+  },
+  "correct": "C",
+  "explanation": "A parent or legal guardian must complete two hours of instruction covering the laws for drivers under 18 and the dangers of teen driving.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 8
+  }
+ },
+ {
+  "n": 10,
+  "question": "During the first six months after a 16- or 17-year-old is newly licensed, who may ride as a passenger?",
+  "options": {
+   "A": "Any friend of the new driver",
+   "B": "Only a licensed instructor, a parent/guardian, or one person 20+ with 4+ years of unsuspended licensure",
+   "C": "Up to two friends under age 18",
+   "D": "No passengers are ever allowed"
+  },
+  "correct": "B",
+  "explanation": "During the first six months of licensure, a 16- or 17-year-old may only carry a licensed driving instructor, a parent or legal guardian, or a qualifying supervising adult -- not friends.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 8
+  }
+ },
+ {
+  "n": 11,
+  "question": "Connecticut's curfew for 16- and 17-year-old drivers generally restricts driving between which hours?",
+  "options": {
+   "A": "9 p.m. and 6 a.m.",
+   "B": "10 p.m. and 5 a.m.",
+   "C": "11 p.m. and 5 a.m.",
+   "D": "Midnight and 6 a.m."
+  },
+  "correct": "C",
+  "explanation": "The curfew runs from 11 p.m. to 5 a.m., with exceptions for employment, school, religious activities, medical necessity, or the Safe Rides program.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 9
+  }
+ },
+ {
+  "n": 12,
+  "question": "Besides never using a hand-held phone, what additional cell phone restriction applies specifically to learner's permit holders and 16- or 17-year-old licensed drivers?",
+  "options": {
+   "A": "They may use hands-free calling but not texting",
+   "B": "They may not use a cell phone or mobile electronic device at all, even hands-free",
+   "C": "They may use a cell phone only for driving directions",
+   "D": "There is no additional restriction beyond the adult rule"
+  },
+  "correct": "B",
+  "explanation": "Learner's permit holders and 16- or 17-year-old licensed drivers may not use a cell phone or mobile electronic device while driving at all, including hands-free devices.",
+  "source": {
+   "section": "Obtaining a Learner's Permit",
+   "page": 8
+  }
+ },
+ {
+  "n": 13,
+  "question": "In the penny test for tire tread, what does it mean if part of Lincoln's head is covered by the tread when the penny is inserted?",
+  "options": {
+   "A": "The tire is dangerously worn and must be replaced immediately",
+   "B": "The tire has a safe amount of tread",
+   "C": "The tire is over-inflated",
+   "D": "The test is inconclusive and must be repeated"
+  },
+  "correct": "B",
+  "explanation": "If any part of Lincoln's head is covered by the tread, the tire has a safe amount of tread; if the tread has worn below that point, the tire's grip is greatly reduced.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 11
+  }
+ },
+ {
+  "n": 14,
+  "question": "If your vehicle has airbags, does Connecticut law still require you to wear a seatbelt?",
+  "options": {
+   "A": "No, airbags make seatbelts unnecessary",
+   "B": "Yes, seatbelts are required even in vehicles equipped with airbags",
+   "C": "Only the driver must wear one; passengers are exempt if airbags are present",
+   "D": "Only required on highways"
+  },
+  "correct": "B",
+  "explanation": "State law requires seatbelts to be worn even if the vehicle has airbags, because airbags do not protect against side or rear impacts or rollovers.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 12
+  }
+ },
+ {
+  "n": 15,
+  "question": "Under Connecticut's child restraint chart, which seat type is required for a child under age 2 or weighing less than 30 pounds?",
+  "options": {
+   "A": "A booster seat",
+   "B": "A rear-facing-only or rear-facing convertible seat with a five-point harness",
+   "C": "A forward-facing seat with a lap belt",
+   "D": "Any seat belt is sufficient"
+  },
+  "correct": "B",
+  "explanation": "Children under 2 years old, or weighing less than 30 pounds regardless of age, must use a rear-facing-only or rear-facing convertible seat with a five-point harness.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 13
+  }
+ },
+ {
+  "n": 16,
+  "question": "A rear-facing child restraint system may not be placed in the front seat of a vehicle under what condition?",
+  "options": {
+   "A": "If the front passenger seat has a functional side airbag",
+   "B": "If the vehicle has fewer than four doors",
+   "C": "If the vehicle is more than 10 years old",
+   "D": "There is no such restriction"
+  },
+  "correct": "A",
+  "explanation": "The law prohibits placing a rear-facing child restraint system in the front seat of a vehicle that has a functional passenger-side airbag.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 13
+  }
+ },
+ {
+  "n": 17,
+  "question": "Connecticut law requires which passengers, beyond those needing a child restraint system, to wear a seat safety belt?",
+  "options": {
+   "A": "Only the front-seat passenger",
+   "B": "Any passenger between 7 and 16 years old",
+   "C": "Only passengers over 18",
+   "D": "No specific age group; it's the passenger's own choice"
+  },
+  "correct": "B",
+  "explanation": "All drivers are obligated to ensure that any passenger between 7 and 16 years old is wearing a seat safety belt.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 13
+  }
+ },
+ {
+  "n": 18,
+  "question": "What is the fine for a driver or passenger who is cited for not wearing a seatbelt in Connecticut?",
+  "options": {
+   "A": "$25",
+   "B": "$50",
+   "C": "$75",
+   "D": "$150"
+  },
+  "correct": "C",
+  "explanation": "A driver or passenger who fails to wear a seatbelt can be cited for a seatbelt violation and fined $75.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 12
+  }
+ },
+ {
+  "n": 19,
+  "question": "Which age group of drivers is prohibited from using a cell phone or mobile electronic device while driving, even in hands-free mode?",
+  "options": {
+   "A": "All drivers, with no exceptions",
+   "B": "Drivers who are 16 or 17 years old",
+   "C": "Drivers over age 65",
+   "D": "Only commercial drivers"
+  },
+  "correct": "B",
+  "explanation": "Drivers who are 16 or 17 years old may not use any type of cell phone or mobile electronic device while driving, including hands-free devices.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 13
+  }
+ },
+ {
+  "n": 20,
+  "question": "According to Connecticut cell phone law, when is it legal to use a hand-held phone while your vehicle is stopped in traffic?",
+  "options": {
+   "A": "It is legal any time the vehicle is not moving",
+   "B": "It is not legal; the ban applies even when temporarily stopped due to traffic or a signal",
+   "C": "Only if the call lasts less than one minute",
+   "D": "Only on highways"
+  },
+  "correct": "B",
+  "explanation": "State law prohibits using a hand-held phone even when a vehicle is only temporarily stopped because of traffic, road conditions, or a traffic control signal.",
+  "source": {
+   "section": "Know Your Vehicle / Seatbelt, Cell Phone & Insurance Laws",
+   "page": 13
+  }
+ },
+ {
+  "n": 21,
+  "question": "Safer drivers tend to look how far ahead of their vehicle while driving?",
+  "options": {
+   "A": "3 seconds",
+   "B": "6 seconds",
+   "C": "12 seconds",
+   "D": "20 seconds"
+  },
+  "correct": "C",
+  "explanation": "Safer drivers look at least 12 seconds ahead of their vehicle, which is about one city block in town or about a quarter mile on the highway.",
+  "source": {
+   "section": "Good Driving Practices",
+   "page": 14
+  }
+ },
+ {
+  "n": 22,
+  "question": "For best control of the steering wheel, the manual recommends placing your left hand and right hand at approximately which clock positions?",
+  "options": {
+   "A": "Left hand 8 to 10 o'clock, right hand 2 to 4 o'clock",
+   "B": "Left hand 12 o'clock, right hand 6 o'clock",
+   "C": "Both hands at 12 o'clock",
+   "D": "Left hand 3 o'clock, right hand 9 o'clock"
+  },
+  "correct": "A",
+  "explanation": "The manual recommends placing your left hand between the 8 and 10 o'clock positions and your right hand between the 2 and 4 o'clock positions.",
+  "source": {
+   "section": "Good Driving Practices",
+   "page": 14
+  }
+ },
+ {
+  "n": 23,
+  "question": "Before starting a vehicle with an automatic transmission, what must the shift selector be in?",
+  "options": {
+   "A": "Drive",
+   "B": "Neutral",
+   "C": "Park",
+   "D": "Reverse"
+  },
+  "correct": "C",
+  "explanation": "For a vehicle with an automatic transmission, you must put the shift selector in park before starting the engine.",
+  "source": {
+   "section": "Good Driving Practices",
+   "page": 14
+  }
+ },
+ {
+  "n": 24,
+  "question": "What color background do all temporary work-zone signs use?",
+  "options": {
+   "A": "Yellow",
+   "B": "Orange",
+   "C": "Blue",
+   "D": "Green"
+  },
+  "correct": "B",
+  "explanation": "All temporary signs in work zones have an orange background with black letters or symbols.",
+  "source": {
+   "section": "Work Zones",
+   "page": 15
+  }
+ },
+ {
+  "n": 25,
+  "question": "In Connecticut, a driver convicted of speeding, disobeying traffic control devices, or endangering a worker within a highway work zone may face a fine of up to how much?",
+  "options": {
+   "A": "$100",
+   "B": "$500",
+   "C": "$1,000",
+   "D": "$2,500"
+  },
+  "correct": "C",
+  "explanation": "Convictions for violations such as speeding or endangering a highway worker within a work zone can bring fines of up to $1,000, along with license points and possible driver retraining.",
+  "source": {
+   "section": "Work Zones",
+   "page": 15
+  }
+ },
+ {
+  "n": 26,
+  "question": "Distracted-driving fines for illegally using a hand-held cellphone are doubled under what circumstance?",
+  "options": {
+   "A": "On any state highway",
+   "B": "While driving in a work zone",
+   "C": "On weekends only",
+   "D": "There is no such doubling"
+  },
+  "correct": "B",
+  "explanation": "Distracted driving fines are doubled for anyone convicted of illegally using a hand-held cellphone or mobile electronic device while driving in a work zone.",
+  "source": {
+   "section": "Work Zones",
+   "page": 15
+  }
+ },
+ {
+  "n": 27,
+  "question": "If there are no reduced speed limit signs posted within a work zone, what speed limit should you follow?",
+  "options": {
+   "A": "10 mph below the normal posted limit",
+   "B": "The normal posted speed limit for that road",
+   "C": "25 mph regardless of the normal limit",
+   "D": "Whatever speed feels safe, with no limit"
+  },
+  "correct": "B",
+  "explanation": "If a work zone has no signs indicating a reduced speed limit, you should obey the normal posted speed limit for that road.",
+  "source": {
+   "section": "Work Zones",
+   "page": 15
+  }
+ },
+ {
+  "n": 28,
+  "question": "Under Connecticut's Vulnerable User's Law, how much distance must a driver allow when passing a vulnerable road user such as a pedestrian or highway worker?",
+  "options": {
+   "A": "1 foot",
+   "B": "2 feet",
+   "C": "3 feet",
+   "D": "6 feet"
+  },
+  "correct": "C",
+  "explanation": "Connecticut's Vulnerable User's Law requires drivers to allow three feet of distance when passing a vulnerable user.",
+  "source": {
+   "section": "Sharing the Road -- Vulnerable Users, Emergency Vehicles, Pedestrians",
+   "page": 16
+  }
+ },
+ {
+  "n": 29,
+  "question": "Under the 'Move Over Law,' what must a driver do when passing any vehicle pulled over on the roadway?",
+  "options": {
+   "A": "Sound the horn to alert the stopped vehicle",
+   "B": "Slow down below the posted speed limit and move over a lane when it is safe to do so",
+   "C": "Stop completely until the vehicle moves",
+   "D": "Flash the high beams twice"
+  },
+  "correct": "B",
+  "explanation": "The Move Over Law requires drivers to slow down below the posted speed limit and move over one lane whenever it is safe to do so when passing a vehicle stopped on the roadway.",
+  "source": {
+   "section": "Sharing the Road -- Vulnerable Users, Emergency Vehicles, Pedestrians",
+   "page": 16
+  }
+ },
+ {
+  "n": 30,
+  "question": "How must you respond when you see or hear an emergency vehicle with sirens or flashing lights approaching from any direction?",
+  "options": {
+   "A": "Speed up to clear the intersection first",
+   "B": "Pull over to the right edge of the road and stop until it has passed",
+   "C": "Continue at the same speed and same lane position",
+   "D": "Pull to the left side of the road"
+  },
+  "correct": "B",
+  "explanation": "You must pull over to the right edge of the road, or as near to the right as possible, and remain stopped until the emergency vehicle has passed, unless directed otherwise by an officer or firefighter.",
+  "source": {
+   "section": "Sharing the Road -- Vulnerable Users, Emergency Vehicles, Pedestrians",
+   "page": 16
+  }
+ },
+ {
+  "n": 31,
+  "question": "A pedestrian who steps to the curb and raises a hand toward oncoming traffic at a crosswalk is doing what, under Connecticut law?",
+  "options": {
+   "A": "Signaling a friend, which drivers can ignore",
+   "B": "Indicating intent to cross, which requires drivers to yield",
+   "C": "Nothing legally significant",
+   "D": "Requesting a ride"
+  },
+  "correct": "B",
+  "explanation": "Raising a hand and arm toward oncoming traffic while stepping to the curb indicates a pedestrian's intent to cross, and drivers must yield the right-of-way.",
+  "source": {
+   "section": "Sharing the Road -- Vulnerable Users, Emergency Vehicles, Pedestrians",
+   "page": 17
+  }
+ },
+ {
+  "n": 32,
+  "question": "What must a driver do when a pedestrian using a guide dog or carrying a white cane is crossing the street?",
+  "options": {
+   "A": "Proceed if the driver has a green light",
+   "B": "Always yield the right-of-way and remain stopped until the pedestrian is out of the road, even with a green light",
+   "C": "Sound the horn to alert the pedestrian",
+   "D": "Yield only if the crosswalk is marked"
+  },
+  "correct": "B",
+  "explanation": "Pedestrians with a guide dog or white cane have absolute right-of-way; drivers must stop and stay stopped until they are completely out of the road, even if the light is green.",
+  "source": {
+   "section": "Sharing the Road -- Vulnerable Users, Emergency Vehicles, Pedestrians",
+   "page": 17
+  }
+ },
+ {
+  "n": 33,
+  "question": "How are bicyclists classified under Connecticut traffic law when riding on a roadway?",
+  "options": {
+   "A": "As pedestrians",
+   "B": "As vehicles, subject to the same rules of the road as motor vehicles",
+   "C": "They have no legal status",
+   "D": "As a special category exempt from all traffic laws"
+  },
+  "correct": "B",
+  "explanation": "Bicyclists are considered vehicles when used on roadways and are expected to follow the same rules of the road as motorized vehicles.",
+  "source": {
+   "section": "Sharing the Road -- Bicyclists",
+   "page": 17
+  }
+ },
+ {
+  "n": 34,
+  "question": "What minimum passing distance must a driver give a bicyclist when passing?",
+  "options": {
+   "A": "1 foot",
+   "B": "2 feet",
+   "C": "3 feet",
+   "D": "5 feet"
+  },
+  "correct": "C",
+  "explanation": "Drivers must slow down and pass only when they can give a minimum of three feet of distance between the vehicle and the bicycle.",
+  "source": {
+   "section": "Sharing the Road -- Bicyclists",
+   "page": 17
+  }
+ },
+ {
+  "n": 35,
+  "question": "What happens to the fine for a driver who fails to yield the right-of-way to a bicyclist in Connecticut?",
+  "options": {
+   "A": "It is cut in half",
+   "B": "It stays the same as any other right-of-way violation",
+   "C": "It is doubled",
+   "D": "There is no fine, only a warning"
+  },
+  "correct": "C",
+  "explanation": "Fines are doubled for a driver's failure to yield the right-of-way to a bicyclist.",
+  "source": {
+   "section": "Sharing the Road -- Bicyclists",
+   "page": 17
+  }
+ },
+ {
+  "n": 36,
+  "question": "At what minimum age does Connecticut law require a bicyclist to wear a helmet?",
+  "options": {
+   "A": "There is no age requirement",
+   "B": "Under age 16",
+   "C": "Under age 12",
+   "D": "Under age 21"
+  },
+  "correct": "B",
+  "explanation": "Bicyclists under 16 years of age are required to wear a helmet; those 16 or older are encouraged to wear one as a safety precaution but are not required to.",
+  "source": {
+   "section": "Sharing the Road -- Bicyclists",
+   "page": 17
+  }
+ },
+ {
+  "n": 37,
+  "question": "A driver about to make a right turn should not pass a bicyclist immediately before the turn. What should the driver do instead?",
+  "options": {
+   "A": "Speed past the bicyclist and turn quickly",
+   "B": "Slow down and let the bicyclist clear the intersection before turning",
+   "C": "Sound the horn and turn immediately",
+   "D": "Stop completely and wait for the bicyclist to dismount"
+  },
+  "correct": "B",
+  "explanation": "To avoid a collision, a driver should slow down and let the cyclist clear the intersection before completing the right turn, rather than passing immediately before turning.",
+  "source": {
+   "section": "Sharing the Road -- Bicyclists",
+   "page": 17
+  }
+ },
+ {
+  "n": 38,
+  "question": "When may a driver legally stop, park, or drive in a designated bicycle lane or path?",
+  "options": {
+   "A": "Never, under any circumstances",
+   "B": "When entering or leaving a driveway or alley, when directed by police, or during an emergency",
+   "C": "Any time there is no bicyclist visible",
+   "D": "Only between 9 a.m. and 5 p.m."
+  },
+  "correct": "B",
+  "explanation": "Drivers may not stop, park, or drive in a bicycle lane or path except when entering or leaving a driveway or alley, performing official duties, being directed by a police officer, or responding to an emergency.",
+  "source": {
+   "section": "Sharing the Road -- Bicyclists",
+   "page": 17
+  }
+ },
+ {
+  "n": 39,
+  "question": "Approximately what share of motorcycle crashes involve another motor vehicle turning left in front of the motorcyclist?",
+  "options": {
+   "A": "About 5 percent",
+   "B": "About 40 percent",
+   "C": "About 75 percent",
+   "D": "About 95 percent"
+  },
+  "correct": "B",
+  "explanation": "About one-half of all motorcycle crashes involve another vehicle, and nearly 40 percent of those were caused by the other vehicle turning left in front of the motorcyclist.",
+  "source": {
+   "section": "Sharing the Road -- Motorcycles",
+   "page": 18
+  }
+ },
+ {
+  "n": 40,
+  "question": "Why should you not assume a motorcycle is about to turn just because its turn signal is flashing?",
+  "options": {
+   "A": "Motorcycle turn signals are always broken",
+   "B": "Motorcycle signals may not self-cancel, and the rider may have forgotten to turn it off",
+   "C": "Motorcycles do not have turn signals",
+   "D": "Turn signals on motorcycles only indicate braking"
+  },
+  "correct": "B",
+  "explanation": "Motorcycle turn signals may not self-cancel, so the rider may have simply forgotten to turn it off; wait until the motorcycle actually begins to turn before pulling out.",
+  "source": {
+   "section": "Sharing the Road -- Motorcycles",
+   "page": 18
+  }
+ },
+ {
+  "n": 41,
+  "question": "What following distance does the manual recommend when driving behind a motorcyclist?",
+  "options": {
+   "A": "1 second",
+   "B": "3 to 4 seconds, or more in wet conditions",
+   "C": "10 seconds minimum",
+   "D": "There is no recommended distance"
+  },
+  "correct": "B",
+  "explanation": "When following a motorcyclist, allow a 3-to-4-second following distance, or more in wet conditions, since motorcycles can stop quickly.",
+  "source": {
+   "section": "Sharing the Road -- Motorcycles",
+   "page": 18
+  }
+ },
+ {
+  "n": 42,
+  "question": "When a motorcycle is passing your vehicle, what should you do?",
+  "options": {
+   "A": "Speed up to make the pass quicker",
+   "B": "Maintain your lane position and speed, and never interfere with the pass",
+   "C": "Move toward the center of your lane",
+   "D": "Flash your high beams at the rider"
+  },
+  "correct": "B",
+  "explanation": "When a motorcycle is passing, maintain your lane position and speed and allow the motorcyclist to complete the maneuver without interference.",
+  "source": {
+   "section": "Sharing the Road -- Motorcycles",
+   "page": 18
+  }
+ },
+ {
+  "n": 43,
+  "question": "What decal typically appears on the back of slow-moving vehicles such as farm tractors traveling 25 mph or less?",
+  "options": {
+   "A": "A yellow diamond",
+   "B": "An orange triangle",
+   "C": "A red octagon",
+   "D": "A blue square"
+  },
+  "correct": "B",
+  "explanation": "Slow-moving vehicles such as farm tractors, animal-drawn vehicles, and roadway maintenance vehicles typically display an orange triangle slow-moving vehicle decal.",
+  "source": {
+   "section": "Sharing the Road -- Slow Vehicles, Ice Cream Trucks, Horses",
+   "page": 18
+  }
+ },
+ {
+  "n": 44,
+  "question": "Using the four-second sight-distance rule, what does it mean if you reach a fixed object before finishing the count 'four-one-thousand'?",
+  "options": {
+   "A": "You are driving at a safe speed",
+   "B": "You are driving too fast for your sight distance and should slow down",
+   "C": "The rule only applies at night",
+   "D": "You should speed up to clear the area faster"
+  },
+  "correct": "B",
+  "explanation": "If you reach the object before finishing the four-second count, you are driving too fast for the distance you can see and must slow down.",
+  "source": {
+   "section": "Sharing the Road -- Slow Vehicles, Ice Cream Trucks, Horses",
+   "page": 18
+  }
+ },
+ {
+  "n": 45,
+  "question": "When approaching or overtaking an ice cream truck that has its flashing lights and stop signal arm extended, how close may you get before stopping?",
+  "options": {
+   "A": "You must stop at least 10 feet from the front or back of the truck",
+   "B": "You must stop at least 50 feet away",
+   "C": "There is no stopping requirement",
+   "D": "You must stop only if children are visible"
+  },
+  "correct": "A",
+  "explanation": "State law requires drivers to stop at least 10 feet from the front or back of an ice cream truck that is displaying flashing lights with its stop and crossing arms extended.",
+  "source": {
+   "section": "Sharing the Road -- Slow Vehicles, Ice Cream Trucks, Horses",
+   "page": 18
+  }
+ },
+ {
+  "n": 46,
+  "question": "After stopping for an ice cream truck, at what maximum speed may you proceed past it?",
+  "options": {
+   "A": "5 mph",
+   "B": "15 mph",
+   "C": "25 mph",
+   "D": "There is no speed restriction once stopped"
+  },
+  "correct": "A",
+  "explanation": "After stopping, you may proceed past the ice cream truck at a reasonable speed, up to 5 mph, while yielding to any pedestrian crossing to or from it.",
+  "source": {
+   "section": "Sharing the Road -- Slow Vehicles, Ice Cream Trucks, Horses",
+   "page": 18
+  }
+ },
+ {
+  "n": 47,
+  "question": "What is a 'No-Zone' around a large truck, bus, or RV?",
+  "options": {
+   "A": "An area where parking is always prohibited",
+   "B": "A danger area, including blind spots, where the vehicle's driver may not be able to see you",
+   "C": "A designated passing lane for smaller vehicles",
+   "D": "A zone where speed limits do not apply"
+  },
+  "correct": "B",
+  "explanation": "No-Zones are danger areas around trucks, buses, and RVs -- including blind spots -- where the driver of that vehicle may not be able to see your car.",
+  "source": {
+   "section": "Sharing the Road -- Trucks, Tractor-Trailers and RVs",
+   "page": 19
+  }
+ },
+ {
+  "n": 48,
+  "question": "A truck's rear No-Zone blind spot can extend approximately how far behind the vehicle?",
+  "options": {
+   "A": "About 20 feet",
+   "B": "About 50 feet",
+   "C": "About 100 feet",
+   "D": "About 200 feet"
+  },
+  "correct": "D",
+  "explanation": "A truck's blind spots may stretch up to about 20 feet in front of the cab and approximately 200 feet behind the truck.",
+  "source": {
+   "section": "Sharing the Road -- Trucks, Tractor-Trailers and RVs",
+   "page": 19
+  }
+ },
+ {
+  "n": 49,
+  "question": "What is the recommended minimum following distance when driving behind a truck?",
+  "options": {
+   "A": "1 second",
+   "B": "2 seconds",
+   "C": "3 seconds",
+   "D": "There is no recommendation"
+  },
+  "correct": "C",
+  "explanation": "Never follow a truck at a time interval of less than three seconds, since following too closely leaves you unable to see around the truck or be seen by its driver.",
+  "source": {
+   "section": "Sharing the Road -- Trucks, Tractor-Trailers and RVs",
+   "page": 20
+  }
+ },
+ {
+  "n": 50,
+  "question": "If a truck is preparing to back into a loading area, what should you do?",
+  "options": {
+   "A": "Quickly drive around it to save time",
+   "B": "Stop and give the truck a chance to back up safely",
+   "C": "Honk continuously until it stops",
+   "D": "Pull directly behind it and wait bumper to bumper"
+  },
+  "correct": "B",
+  "explanation": "If you see a truck driver attempting to back up, stop and give them a chance to do so safely; never attempt to drive around a backing truck.",
+  "source": {
+   "section": "Sharing the Road -- Trucks, Tractor-Trailers and RVs",
+   "page": 20
+  }
+ },
+ {
+  "n": 51,
+  "question": "On a road where your direction of travel has fewer than three lanes, Connecticut law generally requires you to drive in which lane except when passing?",
+  "options": {
+   "A": "The left lane",
+   "B": "The center lane",
+   "C": "The right lane",
+   "D": "Whichever lane has less traffic"
+  },
+  "correct": "C",
+  "explanation": "When your direction of travel is less than three lanes, Connecticut law requires you to drive in the right lane, except when passing or preparing for a left turn or left-side exit.",
+  "source": {
+   "section": "Sharing the Road -- Trucks, Tractor-Trailers and RVs",
+   "page": 20
+  }
+ },
+ {
+  "n": 52,
+  "question": "When merging onto a roadway, about how many seconds of opening in traffic should you look for?",
+  "options": {
+   "A": "1 second",
+   "B": "2 seconds",
+   "C": "4 seconds",
+   "D": "8 seconds"
+  },
+  "correct": "C",
+  "explanation": "Any time you want to merge with traffic, you need an opening of about four seconds to safely enter with a proper cushion of space.",
+  "source": {
+   "section": "Maintaining a Space Cushion",
+   "page": 20
+  }
+ },
+ {
+  "n": 53,
+  "question": "What is the 'three-second rule' used to check?",
+  "options": {
+   "A": "The time it takes to change lanes",
+   "B": "Whether you are following the vehicle ahead too closely",
+   "C": "The time needed to complete a U-turn",
+   "D": "How long a yellow light stays on"
+  },
+  "correct": "B",
+  "explanation": "The three-second rule is a way to check your following distance: if you reach a fixed point before finishing a three-second count after the vehicle ahead passed it, you are following too closely.",
+  "source": {
+   "section": "Maintaining a Space Cushion",
+   "page": 21
+  }
+ },
+ {
+  "n": 54,
+  "question": "According to the manual, which of these situations calls for increasing your following distance to about four seconds?",
+  "options": {
+   "A": "Driving on a sunny, dry day with light traffic",
+   "B": "Following a motorcycle, or driving on slippery roads",
+   "C": "Driving well below the speed limit",
+   "D": "Driving with your high beams on"
+  },
+  "correct": "B",
+  "explanation": "The four-second following distance is recommended in situations such as slippery roads, following a motorcycle, being tailgated, or following a vehicle whose driver can't see you.",
+  "source": {
+   "section": "Maintaining a Space Cushion",
+   "page": 21
+  }
+ },
+ {
+  "n": 55,
+  "question": "If you are being tailgated and there is no lane available to move into, what does the manual recommend?",
+  "options": {
+   "A": "Slam on the brakes to warn the tailgater",
+   "B": "Speed up until the tailgater backs off",
+   "C": "Wait until the road ahead is clear, then reduce speed gradually",
+   "D": "Swerve side to side"
+  },
+  "correct": "C",
+  "explanation": "If you cannot move to another lane, wait until the road ahead is clear and then reduce your speed gradually to encourage the tailgater to pass; never brake suddenly to discourage them.",
+  "source": {
+   "section": "Maintaining a Space Cushion",
+   "page": 22
+  }
+ },
+ {
+  "n": 56,
+  "question": "When changing several lanes at once, what does the manual recommend?",
+  "options": {
+   "A": "Cross all lanes at the same time as quickly as possible",
+   "B": "Take the lanes one at a time, checking blind spots for each",
+   "C": "Only change lanes when stopped at a red light",
+   "D": "Signal once and cross without further checks"
+  },
+  "correct": "B",
+  "explanation": "If you need to cross several lanes, take them one lane at a time, checking your blind spots for each lane before moving into it.",
+  "source": {
+   "section": "Changing Lanes, Passing, Turning, Backing",
+   "page": 23
+  }
+ },
+ {
+  "n": 57,
+  "question": "At 55 mph, roughly how much distance do you need to safely complete a pass, according to the manual's 10-second rule?",
+  "options": {
+   "A": "About 400 feet",
+   "B": "About 800 feet",
+   "C": "Over 1,600 feet, or about a third of a mile",
+   "D": "About 3 miles"
+  },
+  "correct": "C",
+  "explanation": "At 55 mph you need about a 10-second gap to pass, and because an oncoming vehicle covers the same distance in that time, you need over 1,600 feet -- roughly a third of a mile -- of clear space.",
+  "source": {
+   "section": "Changing Lanes, Passing, Turning, Backing",
+   "page": 23
+  }
+ },
+ {
+  "n": 58,
+  "question": "What is illegal about backing a vehicle in a travel lane, except in specific situations?",
+  "options": {
+   "A": "Backing in a travel lane is always legal",
+   "B": "It is illegal and unsafe, except when parallel parking or performing a three-point/K-turn",
+   "C": "It is only illegal at night",
+   "D": "It is illegal only on divided highways"
+  },
+  "correct": "B",
+  "explanation": "Backing a vehicle in any travel lane is illegal and unsafe, except when parallel parking or performing a three-point or K-turn.",
+  "source": {
+   "section": "Changing Lanes, Passing, Turning, Backing",
+   "page": 24
+  }
+ },
+ {
+  "n": 59,
+  "question": "When backing your vehicle, the manual says you should primarily rely on which technique?",
+  "options": {
+   "A": "The rearview mirror only",
+   "B": "The side mirrors only",
+   "C": "Turning around and looking directly through the rear window over your right shoulder",
+   "D": "A backup camera exclusively"
+  },
+  "correct": "C",
+  "explanation": "Turn around and look directly through the rear window over your right shoulder when backing; you cannot see directly behind the vehicle using mirrors alone.",
+  "source": {
+   "section": "Changing Lanes, Passing, Turning, Backing",
+   "page": 24
+  }
+ },
+ {
+  "n": 60,
+  "question": "If you miss your exit or turn on a road, what does the manual say you should do?",
+  "options": {
+   "A": "Back up carefully to the exit",
+   "B": "Continue on to a place where you can safely turn around",
+   "C": "Stop in the travel lane and wait for a gap",
+   "D": "Make an immediate U-turn regardless of signs"
+  },
+  "correct": "B",
+  "explanation": "If you miss your turn or exit, do not back up; instead, continue on to where you can safely turn around.",
+  "source": {
+   "section": "Changing Lanes, Passing, Turning, Backing",
+   "page": 24
+  }
+ },
+ {
+  "n": 61,
+  "question": "How far ahead should you be able to see on a hill or curve, according to the manual's guidance on visibility?",
+  "options": {
+   "A": "About 100 feet",
+   "B": "About one city block",
+   "C": "At least one-third of a mile, about 10 seconds ahead",
+   "D": "There is no specific distance given"
+  },
+  "correct": "C",
+  "explanation": "You should be able to see at least one-third of a mile, or about 10 seconds, ahead on a hill or curve; if you can't, treat it as if an oncoming vehicle is just out of sight.",
+  "source": {
+   "section": "Visibility",
+   "page": 24
+  }
+ },
+ {
+  "n": 62,
+  "question": "Why should you not begin passing another vehicle if you are within one-third of a mile of a hill or curve?",
+  "options": {
+   "A": "It is only a courtesy, not a safety issue",
+   "B": "You should assume an oncoming vehicle may be just out of sight",
+   "C": "Passing near hills is only illegal at night",
+   "D": "There is no restriction near hills or curves"
+  },
+  "correct": "B",
+  "explanation": "Any time your view is blocked by a hill or curve, you should assume an oncoming vehicle is just out of sight and avoid starting a pass within one-third of a mile of it.",
+  "source": {
+   "section": "Visibility",
+   "page": 24
+  }
+ },
+ {
+  "n": 63,
+  "question": "The manual lists 'rubbernecking' -- slowing to stare at a crash or roadside activity -- as risky because it can lead to what?",
+  "options": {
+   "A": "A ticket for distracted driving only",
+   "B": "Running into a vehicle ahead that has slowed or stopped",
+   "C": "Vehicle damage from road debris",
+   "D": "It has no real safety consequence"
+  },
+  "correct": "B",
+  "explanation": "Slowing down to stare at roadside activity, known as rubbernecking, can cause you to run into a vehicle ahead that has slowed or stopped, and it also increases congestion.",
+  "source": {
+   "section": "Visibility",
+   "page": 24
+  }
+ },
+ {
+  "n": 64,
+  "question": "On a wet road, about how much should you reduce your speed compared to dry-road conditions?",
+  "options": {
+   "A": "No reduction is needed",
+   "B": "About 10 mph",
+   "C": "Half your normal speed",
+   "D": "About 40 mph"
+  },
+  "correct": "B",
+  "explanation": "On a wet road you should reduce your speed by about 10 mph, since the vehicle's tires do not grip as well as on a dry road.",
+  "source": {
+   "section": "Hazardous Conditions",
+   "page": 25
+  }
+ },
+ {
+  "n": 65,
+  "question": "On packed snow, how much should you reduce your driving speed?",
+  "options": {
+   "A": "No reduction is necessary",
+   "B": "By about 10 mph",
+   "C": "Cut your speed in half",
+   "D": "Drive at the posted limit but brake earlier"
+  },
+  "correct": "C",
+  "explanation": "On packed snow, you should cut your speed in half; on ice, you must slow to a crawl.",
+  "source": {
+   "section": "Hazardous Conditions",
+   "page": 25
+  }
+ },
+ {
+  "n": 66,
+  "question": "Studded tires are permitted in Connecticut during which period?",
+  "options": {
+   "A": "Year-round",
+   "B": "November 15 through April 30",
+   "C": "December 1 through February 28",
+   "D": "Studded tires are never permitted"
+  },
+  "correct": "B",
+  "explanation": "Studded tires are permitted in Connecticut from November 15th through April 30th.",
+  "source": {
+   "section": "Hazardous Conditions",
+   "page": 25
+  }
+ },
+ {
+  "n": 67,
+  "question": "At approximately what speed do most tires begin to lose good traction on a wet roadway, risking hydroplaning?",
+  "options": {
+   "A": "15 mph",
+   "B": "35 mph",
+   "C": "55 mph",
+   "D": "75 mph"
+  },
+  "correct": "B",
+  "explanation": "On a wet road, most tires have good traction up to about 35 mph; beyond that, tires can begin to ride up on the water, a condition called hydroplaning.",
+  "source": {
+   "section": "Hazardous Conditions",
+   "page": 25
+  }
+ },
+ {
+  "n": 68,
+  "question": "If your vehicle begins to hydroplane and lose traction, what should you do with the steering wheel?",
+  "options": {
+   "A": "Turn it sharply to regain control immediately",
+   "B": "Keep it straight and only turn slowly if absolutely necessary",
+   "C": "Turn it rapidly back and forth",
+   "D": "Let go of the wheel entirely"
+  },
+  "correct": "B",
+  "explanation": "If you feel your tires lose traction, ease off the gas and keep the steering wheel straight; only turn slowly if it's an emergency, since a sharp turn can cause a skid.",
+  "source": {
+   "section": "Hazardous Conditions",
+   "page": 25
+  }
+ },
+ {
+  "n": 69,
+  "question": "According to the manual, what should you do with your following distance when you notice a driver who appears to be distracted?",
+  "options": {
+   "A": "Follow more closely so you can react faster",
+   "B": "Maintain a safe following distance of about 3 to 4 seconds and give them extra room",
+   "C": "Pass immediately regardless of conditions",
+   "D": "Flash your lights to get their attention"
+  },
+  "correct": "B",
+  "explanation": "Give a distracted driver plenty of room and maintain a safe following distance of 3 to 4 seconds, since they may not be aware of your presence.",
+  "source": {
+   "section": "Dangerous Driving Behaviors -- Aggressive Driving, Distraction, Fatigue",
+   "page": 27
+  }
+ },
+ {
+  "n": 70,
+  "question": "Which age group does the manual identify as regularly sleep-deprived and at special risk of a fatigue-related crash?",
+  "options": {
+   "A": "Ages 16 to 24",
+   "B": "Ages 25 to 35",
+   "C": "Ages 40 to 50",
+   "D": "Ages 60 and older"
+  },
+  "correct": "A",
+  "explanation": "Young adults ages 16 to 24 often need more sleep than the average adult and are identified as being at special risk for fatigue-related crashes.",
+  "source": {
+   "section": "Dangerous Driving Behaviors -- Aggressive Driving, Distraction, Fatigue",
+   "page": 28
+  }
+ },
+ {
+  "n": 71,
+  "question": "What does the manual suggest as a proper way to deal with drowsiness while driving?",
+  "options": {
+   "A": "Turn up the radio and push through",
+   "B": "Pull off the road, park in a safe place, and take a 15-to-20-minute nap",
+   "C": "Drink several cups of coffee and continue immediately",
+   "D": "Roll down the windows and keep driving at the same speed"
+  },
+  "correct": "B",
+  "explanation": "If you show signs of drowsiness, pull off the road, park in a safe place, and take a short nap of about 15 to 20 minutes.",
+  "source": {
+   "section": "Dangerous Driving Behaviors -- Aggressive Driving, Distraction, Fatigue",
+   "page": 28
+  }
+ },
+ {
+  "n": 72,
+  "question": "According to the manual, drivers should take a break roughly how often on a long trip?",
+  "options": {
+   "A": "Every 500 miles or 8 hours",
+   "B": "Every 100 miles or about 2 hours",
+   "C": "Only at the halfway point",
+   "D": "Breaks are not recommended, as they interrupt focus"
+  },
+  "correct": "B",
+  "explanation": "The manual recommends scheduling proper breaks about every 100 miles or every 2 hours during long trips.",
+  "source": {
+   "section": "Dangerous Driving Behaviors -- Aggressive Driving, Distraction, Fatigue",
+   "page": 28
+  }
+ },
+ {
+  "n": 73,
+  "question": "According to the manual, what is the only effective way to lower your blood alcohol content (BAC) once you've been drinking?",
+  "options": {
+   "A": "Drinking coffee",
+   "B": "Taking a cold shower",
+   "C": "Letting time pass",
+   "D": "Exercising vigorously"
+  },
+  "correct": "C",
+  "explanation": "There is no way to sober up quickly -- coffee, fresh air, exercise, and cold showers do not help. Time is the only thing that will lower your BAC.",
+  "source": {
+   "section": "Drinking and Driving",
+   "page": 33
+  }
+ },
+ {
+  "n": 74,
+  "question": "In Connecticut, a driver under age 21 could be considered legally impaired after how much alcohol?",
+  "options": {
+   "A": "Only after three or more drinks",
+   "B": "Only if visibly intoxicated",
+   "C": "After just one drink",
+   "D": "Age does not affect the impairment threshold"
+  },
+  "correct": "C",
+  "explanation": "In Connecticut, people under 21 years old could be considered impaired after having only one drink of alcohol.",
+  "source": {
+   "section": "Drinking and Driving",
+   "page": 33
+  }
+ },
+ {
+  "n": 75,
+  "question": "Why does the manual warn against combining alcohol with other drugs, prescription or over-the-counter?",
+  "options": {
+   "A": "It has no additional effect beyond alcohol alone",
+   "B": "The combination can multiply alcohol's effects or add effects of its own",
+   "C": "It is only dangerous when combined with illegal drugs",
+   "D": "It only affects reaction time, not judgment"
+  },
+  "correct": "B",
+  "explanation": "Combining alcohol with other drugs can multiply alcohol's effects or add separate effects of its own, further reducing your ability to drive safely.",
+  "source": {
+   "section": "Drinking and Driving",
+   "page": 33
+  }
+ },
+ {
+  "n": 76,
+  "question": "If a driver fails a BAC test after a DUI arrest, for how long, at minimum, will the operator's license be suspended?",
+  "options": {
+   "A": "10 days",
+   "B": "45 days",
+   "C": "6 months",
+   "D": "1 year"
+  },
+  "correct": "B",
+  "explanation": "If a driver fails a BAC test, the operator's license will be suspended for at least 45 days, and an ignition interlock device will be required as a condition of reinstatement.",
+  "source": {
+   "section": "Alcohol and the Law",
+   "page": 33
+  }
+ },
+ {
+  "n": 77,
+  "question": "Connecticut's zero-tolerance law defines impairment for drivers under 21 as a blood alcohol content of what level or higher?",
+  "options": {
+   "A": "0.00%",
+   "B": "0.02%",
+   "C": "0.05%",
+   "D": "0.08%"
+  },
+  "correct": "B",
+  "explanation": "Connecticut's zero-tolerance law sets the threshold for drivers under 21 at a BAC of two hundredths of one percent (.02%) or higher, on both public roads and private property.",
+  "source": {
+   "section": "Alcohol and the Law",
+   "page": 33
+  }
+ },
+ {
+  "n": 78,
+  "question": "If a driver refuses to take a BAC test after being arrested for DUI, what happens to their operator's license, regardless of age?",
+  "options": {
+   "A": "Nothing, since no test was completed",
+   "B": "It is suspended for at least 45 days",
+   "C": "It is suspended for exactly 10 days",
+   "D": "Only a warning is issued"
+  },
+  "correct": "B",
+  "explanation": "Regardless of age, refusing to take a BAC test results in a license suspension of at least 45 days and a required ignition interlock device.",
+  "source": {
+   "section": "Alcohol and the Law",
+   "page": 33
+  }
+ },
+ {
+  "n": 79,
+  "question": "What visual signal do police vehicles typically use when attempting to stop a driver?",
+  "options": {
+   "A": "Flashing amber lights only",
+   "B": "Flashing blue, or flashing blue and red, lights",
+   "C": "A solid white spotlight only",
+   "D": "Flashing green lights"
+  },
+  "correct": "B",
+  "explanation": "Police vehicles attempting to stop drivers typically use a flashing blue, or flashing blue and red, light or an audible signal.",
+  "source": {
+   "section": "Stopping for Police and Operator Retraining",
+   "page": 35
+  }
+ },
+ {
+  "n": 80,
+  "question": "When you are pulled over at night, what does the manual recommend doing before the officer approaches?",
+  "options": {
+   "A": "Turn off all vehicle lights",
+   "B": "Turn on the vehicle's interior light",
+   "C": "Get out of the vehicle immediately",
+   "D": "Flash your high beams repeatedly"
+  },
+  "correct": "B",
+  "explanation": "If stopped at night, turn on the vehicle's interior light after stopping and before the officer approaches.",
+  "source": {
+   "section": "Stopping for Police and Operator Retraining",
+   "page": 35
+  }
+ },
+ {
+  "n": 81,
+  "question": "Who is generally required to complete Connecticut's Operator Retraining Program after two or more moving violations?",
+  "options": {
+   "A": "Only drivers 65 and older",
+   "B": "Anyone age 24 or younger",
+   "C": "Only commercial drivers",
+   "D": "No one; the program is optional"
+  },
+  "correct": "B",
+  "explanation": "Anyone age 24 or younger who commits two or more moving violations or suspension violations must complete the DMV-certified Operator Retraining Program.",
+  "source": {
+   "section": "Stopping for Police and Operator Retraining",
+   "page": 35
+  }
+ },
+ {
+  "n": 82,
+  "question": "Posted speed limits are set for what kind of driving conditions?",
+  "options": {
+   "A": "The worst possible conditions",
+   "B": "Ideal conditions",
+   "C": "Nighttime conditions only",
+   "D": "Conditions with heavy traffic"
+  },
+  "correct": "B",
+  "explanation": "Speed limits are posted for ideal conditions; you must slow down below the posted limit when the road is wet or icy, visibility is poor, or traffic is heavy.",
+  "source": {
+   "section": "Speed Limits and Stopping",
+   "page": 36
+  }
+ },
+ {
+  "n": 83,
+  "question": "Roughly how much farther does it take a vehicle to stop at 60 mph compared to 30 mph?",
+  "options": {
+   "A": "About the same distance",
+   "B": "Twice the distance",
+   "C": "Over three times the distance",
+   "D": "Ten times the distance"
+  },
+  "correct": "C",
+  "explanation": "Stopping at 60 mph takes over three times the distance it takes at 30 mph, not merely twice as one might assume.",
+  "source": {
+   "section": "Speed Limits and Stopping",
+   "page": 36
+  }
+ },
+ {
+  "n": 84,
+  "question": "At about 50 mph on dry pavement with good tires and brakes, roughly how far does it take to react and bring a vehicle to a stop?",
+  "options": {
+   "A": "About 50 feet",
+   "B": "About 200 feet",
+   "C": "About 400 feet",
+   "D": "About 1,000 feet"
+  },
+  "correct": "C",
+  "explanation": "At 50 mph, it can take about 400 feet -- roughly the length of a city block -- to react to a hazard and bring the vehicle to a stop.",
+  "source": {
+   "section": "Speed Limits and Stopping",
+   "page": 36
+  }
+ },
+ {
+  "n": 85,
+  "question": "At an intersection with no stop sign, yield sign, or traffic signal, which vehicle generally has the right-of-way?",
+  "options": {
+   "A": "The vehicle that arrives first, regardless of position",
+   "B": "The vehicle coming from the right",
+   "C": "The larger vehicle",
+   "D": "The vehicle already signaling a turn"
+  },
+  "correct": "B",
+  "explanation": "At an intersection with no stop sign, yield sign, or signal, drivers must yield to vehicles coming from the right.",
+  "source": {
+   "section": "Right-of-Way",
+   "page": 36
+  }
+ },
+ {
+  "n": 86,
+  "question": "At a four-way stop, if two vehicles arrive at exactly the same time, which one has the right-of-way?",
+  "options": {
+   "A": "The vehicle on the left",
+   "B": "The vehicle on the right",
+   "C": "Whichever vehicle is larger",
+   "D": "Neither; both must wait for a third vehicle to arrive"
+  },
+  "correct": "B",
+  "explanation": "At a four-way stop, the driver who arrives first goes first; if two vehicles arrive at the same time, the vehicle on the right goes first.",
+  "source": {
+   "section": "Right-of-Way",
+   "page": 37
+  }
+ },
+ {
+  "n": 87,
+  "question": "A driver turning left at an intersection must yield to which traffic?",
+  "options": {
+   "A": "Oncoming vehicles going straight",
+   "B": "No one; left-turning traffic always has priority",
+   "C": "Only pedestrians, not vehicles",
+   "D": "Only vehicles turning right"
+  },
+  "correct": "A",
+  "explanation": "Drivers turning left must yield to oncoming vehicles that are going straight through the intersection.",
+  "source": {
+   "section": "Right-of-Way",
+   "page": 36
+  }
+ },
+ {
+  "n": 88,
+  "question": "Under what circumstance are you not required to stop for a school bus displaying flashing red lights?",
+  "options": {
+   "A": "If you are running late",
+   "B": "If the bus is traveling toward you and a median or physical barrier separates the roadways",
+   "C": "If there are no children visible near the bus",
+   "D": "If your vehicle has its own flashing hazard lights on"
+  },
+  "correct": "B",
+  "explanation": "You are not required to stop for a school bus with flashing red lights only if it is traveling toward you and a median or other physical barrier separates the roadway.",
+  "source": {
+   "section": "Right-of-Way",
+   "page": 37
+  }
+ },
+ {
+  "n": 89,
+  "question": "After a stopped school bus's red lights stop flashing, what should a driver do before proceeding?",
+  "options": {
+   "A": "Proceed immediately, since the danger has passed",
+   "B": "Watch for children until they have completely left the roadway and it is safe to proceed",
+   "C": "Honk before proceeding",
+   "D": "Wait exactly 30 seconds before proceeding"
+  },
+  "correct": "B",
+  "explanation": "After the school bus's red lights stop flashing, you should watch for children along the road and not proceed until they have completely left the roadway.",
+  "source": {
+   "section": "Right-of-Way",
+   "page": 37
+  }
+ },
+ {
+  "n": 90,
+  "question": "When approaching a roundabout, entering traffic must yield to which traffic?",
+  "options": {
+   "A": "No one; entering traffic always has the right-of-way",
+   "B": "Traffic already circulating in the roundabout",
+   "C": "Only vehicles that are turning right",
+   "D": "Only pedestrians, not vehicles"
+  },
+  "correct": "B",
+  "explanation": "Entering traffic must yield the right-of-way to traffic already circulating within the roundabout, as well as to pedestrians in the crosswalk.",
+  "source": {
+   "section": "Roundabouts and U-Turns",
+   "page": 37
+  }
+ },
+ {
+  "n": 91,
+  "question": "What should you never do while driving through a roundabout?",
+  "options": {
+   "A": "Use your turn signal",
+   "B": "Stop within the roundabout to let other traffic enter from another leg",
+   "C": "Yield to pedestrians in the crosswalk",
+   "D": "Slow down before entering"
+  },
+  "correct": "B",
+  "explanation": "You should never stop within a roundabout to allow traffic to enter from another leg; keep moving once you have entered.",
+  "source": {
+   "section": "Roundabouts and U-Turns",
+   "page": 37
+  }
+ },
+ {
+  "n": 92,
+  "question": "Where are U-turns never legal in Connecticut, according to the manual?",
+  "options": {
+   "A": "On residential streets",
+   "B": "On an expressway",
+   "C": "At any intersection",
+   "D": "U-turns are always legal"
+  },
+  "correct": "B",
+  "explanation": "U-turns are never legal on an expressway; elsewhere, you must check for signs prohibiting them before making one.",
+  "source": {
+   "section": "Roundabouts and U-Turns",
+   "page": 37
+  }
+ },
+ {
+  "n": 93,
+  "question": "How close to a fire hydrant is a driver prohibited from parking?",
+  "options": {
+   "A": "Within 5 feet",
+   "B": "Within 10 feet",
+   "C": "Within 20 feet",
+   "D": "Within 25 feet"
+  },
+  "correct": "B",
+  "explanation": "Drivers may not park within 10 feet of a fire hydrant, so that firefighters have quick access in an emergency.",
+  "source": {
+   "section": "Parking",
+   "page": 37
+  }
+ },
+ {
+  "n": 94,
+  "question": "How close to a stop sign or a pedestrian safety zone is parking prohibited?",
+  "options": {
+   "A": "Within 10 feet",
+   "B": "Within 15 feet",
+   "C": "Within 25 feet",
+   "D": "Within 50 feet"
+  },
+  "correct": "C",
+  "explanation": "Parking is prohibited within 25 feet of a stop sign and within 25 feet of a pedestrian safety zone, so that visibility is not blocked.",
+  "source": {
+   "section": "Parking",
+   "page": 37
+  }
+ },
+ {
+  "n": 95,
+  "question": "How far from the curb may a legally parked vehicle be, at most?",
+  "options": {
+   "A": "No more than 1 foot",
+   "B": "No more than 3 feet",
+   "C": "No more than 6 feet",
+   "D": "There is no limit"
+  },
+  "correct": "A",
+  "explanation": "A parked vehicle may not be more than one foot from the curb.",
+  "source": {
+   "section": "Parking",
+   "page": 37
+  }
+ },
+ {
+  "n": 96,
+  "question": "When parking on a hill, which way should you turn your wheels?",
+  "options": {
+   "A": "Straight ahead, regardless of the slope",
+   "B": "Sharply toward the side of the road or curb, so the vehicle rolls away from traffic if it moves",
+   "C": "Away from the curb, toward the travel lane",
+   "D": "It does not matter which way the wheels point"
+  },
+  "correct": "B",
+  "explanation": "When parking on a hill, turn your wheels sharply toward the side of the road or curb so that if the vehicle starts to roll, it rolls away from traffic.",
+  "source": {
+   "section": "Parking",
+   "page": 37
+  }
+ },
+ {
+  "n": 97,
+  "question": "When must you legally turn on your headlights, according to the manual's rule linking them to another vehicle control?",
+  "options": {
+   "A": "Whenever your windshield wipers are on",
+   "B": "Only after 9 p.m.",
+   "C": "Only in a designated headlight zone",
+   "D": "Headlights are never legally required"
+  },
+  "correct": "A",
+  "explanation": "It's the law: if you turn on your windshield wipers because of rain or snow, you must also turn on your headlights.",
+  "source": {
+   "section": "Lights, Horn, and Turn Signals",
+   "page": 38
+  }
+ },
+ {
+  "n": 98,
+  "question": "At about what point should you dim your high beams for an oncoming vehicle?",
+  "options": {
+   "A": "When it is directly beside you",
+   "B": "When you are within about one block of it",
+   "C": "Only if the other driver flashes first",
+   "D": "High beams never need to be dimmed"
+  },
+  "correct": "B",
+  "explanation": "Dim your high beams whenever you come within about a one-block distance of an oncoming vehicle.",
+  "source": {
+   "section": "Lights, Horn, and Turn Signals",
+   "page": 38
+  }
+ },
+ {
+  "n": 99,
+  "question": "If an oncoming driver's high beams are blinding you and they do not dim after you flash your own lights, what should you do?",
+  "options": {
+   "A": "Stare directly at their headlights to signal your displeasure",
+   "B": "Look toward the right side of the road instead of at their headlights",
+   "C": "Turn your own headlights off completely",
+   "D": "Stop your vehicle in the roadway"
+  },
+  "correct": "B",
+  "explanation": "If flashing your lights does not get the other driver to dim their high beams, look toward the right side of the road to avoid being blinded and stay on course using the edge of the road as a guide.",
+  "source": {
+   "section": "Lights, Horn, and Turn Signals",
+   "page": 38
+  }
+ },
+ {
+  "n": 100,
+  "question": "About how far ahead can your high-beam headlights typically let you see at night?",
+  "options": {
+   "A": "About 100 feet",
+   "B": "About 200 feet",
+   "C": "About 400 feet",
+   "D": "About 1,000 feet"
+  },
+  "correct": "C",
+  "explanation": "High-beam headlights typically let you see about 400 feet ahead, meaning you should drive at a speed that allows you to stop within that distance, or about 50 mph.",
+  "source": {
+   "section": "Lights, Horn, and Turn Signals",
+   "page": 38
+  }
+ },
+ {
+  "n": 101,
+  "question": "How many seconds before making a turn or lane change should you signal, according to the manual?",
+  "options": {
+   "A": "At least 1 second",
+   "B": "At least 3 seconds",
+   "C": "At least 10 seconds",
+   "D": "Signaling time is not specified"
+  },
+  "correct": "B",
+  "explanation": "You should try to signal at least three seconds before you make your move, giving other drivers time to react.",
+  "source": {
+   "section": "Lights, Horn, and Turn Signals",
+   "page": 38
+  }
+ },
+ {
+  "n": 102,
+  "question": "If your brakes fail, what is the first thing the manual recommends trying?",
+  "options": {
+   "A": "Turn off the engine immediately",
+   "B": "Pump the brake pedal several times to build up pressure",
+   "C": "Steer directly into a guardrail",
+   "D": "Shift into park while moving"
+  },
+  "correct": "B",
+  "explanation": "If your brakes stop working, first pump the brake pedal several times, which can often build up enough pressure to stop the vehicle.",
+  "source": {
+   "section": "Vehicle Emergencies and Collisions",
+   "page": 39
+  }
+ },
+ {
+  "n": 103,
+  "question": "If your vehicle has ABS and you need to make an emergency stop, what should you do with the brake pedal?",
+  "options": {
+   "A": "Pump it rapidly",
+   "B": "Press down firmly and hold it, even if you feel it pushing back",
+   "C": "Tap it lightly and repeatedly",
+   "D": "Avoid the brake and steer only"
+  },
+  "correct": "B",
+  "explanation": "With ABS, press the brake pedal firmly and keep pressing; you may feel it push back, but the system needs continuous pressure to work.",
+  "source": {
+   "section": "Vehicle Emergencies and Collisions",
+   "page": 40
+  }
+ },
+ {
+  "n": 104,
+  "question": "If your vehicle starts to skid, in which direction should you steer?",
+  "options": {
+   "A": "Away from the direction of the skid",
+   "B": "In the direction you want the vehicle to go, correcting as it straightens",
+   "C": "Keep the wheel perfectly straight and never turn it",
+   "D": "Turn the wheel as far as it will go, in either direction"
+  },
+  "correct": "B",
+  "explanation": "If your vehicle begins to skid, steer in the direction you want the vehicle to go, then straighten out and correct again if it starts to swing the other way.",
+  "source": {
+   "section": "Vehicle Emergencies and Collisions",
+   "page": 40
+  }
+ },
+ {
+  "n": 105,
+  "question": "What must you do if you are involved in a crash that results in an injury or death?",
+  "options": {
+   "A": "Leave the scene and report it online later",
+   "B": "Stop and remain until police have obtained the information they need",
+   "C": "Only stop if your vehicle is damaged",
+   "D": "Move your vehicle immediately, regardless of injuries"
+  },
+  "correct": "B",
+  "explanation": "It is a crime to leave the scene of a crash involving an injury or death before police have talked to you and gathered the necessary information.",
+  "source": {
+   "section": "Vehicle Emergencies and Collisions",
+   "page": 41
+  }
+ },
+ {
+  "n": 106,
+  "question": "If you hit a parked vehicle and cannot locate the owner, what should you do?",
+  "options": {
+   "A": "Drive away; nothing further is required",
+   "B": "Leave a note with the date, time, and how you can be reached",
+   "C": "Wait exactly 10 minutes, then leave without a note",
+   "D": "Only report it if the damage exceeds $500"
+  },
+  "correct": "B",
+  "explanation": "If you cannot find the owner of a parked vehicle you hit, leave a visible note with the date, time, and how you can be reached, and report the accident to the police.",
+  "source": {
+   "section": "Vehicle Emergencies and Collisions",
+   "page": 41
+  }
+ },
+ {
+  "n": 107,
+  "question": "What information must drivers involved in a crash exchange with each other?",
+  "options": {
+   "A": "Only their names",
+   "B": "Name, address, driver's license number, vehicle information, and insurance information",
+   "C": "Only insurance company names",
+   "D": "No exchange is legally required"
+  },
+  "correct": "B",
+  "explanation": "Drivers involved in a crash must exchange names, addresses, driver's license numbers, vehicle information, and insurance company and policy information.",
+  "source": {
+   "section": "Vehicle Emergencies and Collisions",
+   "page": 41
+  }
+ },
+ {
+  "n": 108,
+  "question": "What do dashed white lines between lanes moving in the same direction indicate?",
+  "options": {
+   "A": "You may cross to change lanes if it is safe to do so",
+   "B": "Lane changing is prohibited",
+   "C": "The lane ends ahead",
+   "D": "You must reduce your speed"
+  },
+  "correct": "A",
+  "explanation": "Dashed white lines between lanes moving the same direction show that you may cross to change lanes when it is safe.",
+  "source": {
+   "section": "Pavement Markings",
+   "page": 43
+  }
+ },
+ {
+  "n": 109,
+  "question": "A solid double yellow line down the center of a two-way road generally means what?",
+  "options": {
+   "A": "Passing is allowed on either side",
+   "B": "No passing on either side, except to turn left into or out of a driveway, alley, or street",
+   "C": "The lane is closed ahead",
+   "D": "It marks a bicycle lane"
+  },
+  "correct": "B",
+  "explanation": "Solid double yellow lines mark a no-passing center line, though you may still cross them to make a left turn to or from an alley, private road, driveway, or street.",
+  "source": {
+   "section": "Pavement Markings",
+   "page": 44
+  }
+ },
+ {
+  "n": 110,
+  "question": "What does a dashed yellow line running alongside a solid yellow line indicate?",
+  "options": {
+   "A": "Passing is permitted on the side with the broken line, but not on the solid-line side",
+   "B": "Passing is prohibited on both sides",
+   "C": "The road becomes one-way ahead",
+   "D": "It marks the edge of the pavement"
+  },
+  "correct": "A",
+  "explanation": "A dashed yellow line alongside a solid yellow line means passing is permitted only from the side with the broken line, not the side with the solid line.",
+  "source": {
+   "section": "Pavement Markings",
+   "page": 44
+  }
+ },
+ {
+  "n": 111,
+  "question": "A white diamond symbol painted on a lane, paired with a sign reading 'HOV,' indicates what kind of lane?",
+  "options": {
+   "A": "A lane reserved for high-occupancy vehicles carrying a minimum number of people",
+   "B": "A lane reserved for hybrid vehicles only",
+   "C": "A lane for highway on-ramps",
+   "D": "A lane reserved for heavy vehicles only"
+  },
+  "correct": "A",
+  "explanation": "HOV stands for 'high occupancy vehicles'; the diamond-shaped marker indicates a lane reserved for vehicles carrying at least the number of people posted on nearby signs.",
+  "source": {
+   "section": "Pavement Markings",
+   "page": 44
+  }
+ },
+ {
+  "n": 112,
+  "question": "A shared center lane marked with left-turn arrows pointing in both directions is used for what?",
+  "options": {
+   "A": "Passing slower traffic only",
+   "B": "Left turns (or U-turns where permitted) by traffic from either direction",
+   "C": "Parking during off-peak hours",
+   "D": "Bicycle traffic only"
+  },
+  "correct": "B",
+  "explanation": "A shared center lane is reserved for left turns, or U-turns where permitted, and can be used by vehicles traveling in either direction.",
+  "source": {
+   "section": "Pavement Markings",
+   "page": 44
+  }
+ },
+ {
+  "n": 113,
+  "question": "What does a bicycle 'sharrow' marking -- two chevrons painted above a bicycle symbol -- indicate?",
+  "options": {
+   "A": "Bicycles are prohibited on this road",
+   "B": "The lane is shared by vehicle and bicycle traffic",
+   "C": "A dedicated bike lane begins here",
+   "D": "A bicycle repair station is nearby"
+  },
+  "correct": "B",
+  "explanation": "A bicycle sharrow indicates that the travel lane is shared by vehicle and bicycle traffic, serving as an added reminder to watch for cyclists.",
+  "source": {
+   "section": "Pavement Markings",
+   "page": 44
+  }
+ },
+ {
+  "n": 114,
+  "question": "What must you do if you are already in an intersection when the light turns yellow?",
+  "options": {
+   "A": "Stop immediately, even inside the intersection",
+   "B": "Continue cautiously through the intersection rather than stopping abruptly",
+   "C": "Reverse out of the intersection",
+   "D": "Wait for the light to turn green again"
+  },
+  "correct": "B",
+  "explanation": "If you are already in the intersection when the yellow light appears, continue cautiously through rather than stopping abruptly, which can cause a collision.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  }
+ },
+ {
+  "n": 115,
+  "question": "What does a flashing red traffic light mean?",
+  "options": {
+   "A": "Proceed with caution without stopping",
+   "B": "The same as a stop sign: come to a full stop, then proceed when safe",
+   "C": "The signal is broken and should be ignored",
+   "D": "Only pedestrians must stop"
+  },
+  "correct": "B",
+  "explanation": "A flashing red traffic light means the same as a stop sign -- you must come to a full stop and may proceed only when it is safe.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  }
+ },
+ {
+  "n": 116,
+  "question": "What does a flashing yellow traffic light mean?",
+  "options": {
+   "A": "Stop completely before proceeding",
+   "B": "Slow down and proceed with caution",
+   "C": "The signal has failed; treat it as a four-way stop",
+   "D": "Only left turns are permitted"
+  },
+  "correct": "B",
+  "explanation": "A flashing yellow traffic light means you should slow down and proceed with caution -- it does not require a full stop.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  }
+ },
+ {
+  "n": 117,
+  "question": "What does a steady green traffic light allow a driver turning left to do?",
+  "options": {
+   "A": "Turn left immediately regardless of oncoming traffic",
+   "B": "Turn left only when it is safe to do so, yielding to oncoming traffic",
+   "C": "Turning left on a steady green is never allowed",
+   "D": "Wait for a green arrow only"
+  },
+  "correct": "B",
+  "explanation": "On a steady green light, a driver may turn left, but only when it is safe to do so and after yielding to oncoming traffic going straight.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  }
+ },
+ {
+  "n": 118,
+  "question": "What does a steady red arrow signal require a driver to do?",
+  "options": {
+   "A": "Proceed cautiously in the arrow's direction",
+   "B": "Stop and not go in the arrow's direction until it changes to green",
+   "C": "Turn only if no other vehicles are visible",
+   "D": "Treat it exactly like a flashing yellow arrow"
+  },
+  "correct": "B",
+  "explanation": "A red arrow means you must stop and may not go in that direction until the arrow turns off and a green arrow or light appears.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  }
+ },
+ {
+  "n": 119,
+  "question": "At a High-Intensity Activated crossWalK (HAWK) pedestrian signal showing solid red, what must drivers do?",
+  "options": {
+   "A": "Proceed with caution",
+   "B": "Come to a complete stop while the pedestrian is crossing",
+   "C": "Only slow down slightly",
+   "D": "The solid red phase does not apply to drivers"
+  },
+  "correct": "B",
+  "explanation": "A solid red HAWK signal means pedestrians are in the crosswalk, and drivers must come to a complete stop.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  },
+  "sign": "hawk_red"
+ },
+ {
+  "n": 120,
+  "question": "At a HAWK pedestrian signal, what does a flashing red phase mean for drivers?",
+  "options": {
+   "A": "Stop, but you may proceed once pedestrians have cleared the crosswalk",
+   "B": "Proceed immediately without stopping",
+   "C": "The signal is now permanently dark",
+   "D": "Only bicycles must stop"
+  },
+  "correct": "A",
+  "explanation": "A flashing red HAWK signal means the signal is about to deactivate: drivers must stop but may proceed once pedestrians have cleared the crosswalk.",
+  "source": {
+   "section": "Traffic Signals",
+   "page": 45
+  },
+  "sign": "hawk_flash_red"
+ },
+ {
+  "n": 121,
+  "question": "What does an octagon-shaped traffic sign always mean?",
+  "options": {
+   "A": "Yield",
+   "B": "Stop",
+   "C": "Railroad crossing ahead",
+   "D": "School zone"
+  },
+  "correct": "B",
+  "explanation": "The octagon (eight-sided) shape always means stop; it is used only for stop signs.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 46
+  },
+  "sign": "octagon_shape"
+ },
+ {
+  "n": 122,
+  "question": "What does a downward-pointing red triangle sign mean?",
+  "options": {
+   "A": "Stop",
+   "B": "Slow down and yield the right-of-way, stopping if necessary",
+   "C": "No U-turn",
+   "D": "Railroad crossing"
+  },
+  "correct": "B",
+  "explanation": "A triangular sign means yield: slow down to a speed reasonable for conditions and yield the right-of-way, stopping if necessary.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 46
+  },
+  "sign": "triangle_shape"
+ },
+ {
+  "n": 123,
+  "question": "A diamond-shaped sign is generally used for what type of message?",
+  "options": {
+   "A": "Regulatory rules, like speed limits",
+   "B": "Warnings of special conditions or hazards ahead",
+   "C": "Guide information, like mileage to a city",
+   "D": "Service information, like gas stations"
+  },
+  "correct": "B",
+  "explanation": "Diamond-shaped signs warn drivers of special conditions or hazards ahead and call for caution and readiness to slow or stop.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 46
+  },
+  "sign": "diamond_shape"
+ },
+ {
+  "n": 124,
+  "question": "What does a pentagon-shaped sign indicate?",
+  "options": {
+   "A": "A railroad crossing",
+   "B": "A school zone or school crossing",
+   "C": "A hospital zone",
+   "D": "A no-passing zone"
+  },
+  "correct": "B",
+  "explanation": "The pentagon (five-sided) shape is used to mark school zones and warn drivers about school crossings.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 46
+  },
+  "sign": "pentagon_shape"
+ },
+ {
+  "n": 125,
+  "question": "What color are all regulatory signs that carry a red background, such as STOP, YIELD, or WRONG WAY?",
+  "options": {
+   "A": "They are always red",
+   "B": "They are always yellow",
+   "C": "They are always green",
+   "D": "They are always brown"
+  },
+  "correct": "A",
+  "explanation": "All red signs -- such as STOP, YIELD, DO NOT ENTER, and WRONG WAY -- are regulatory signs that must be obeyed.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 47
+  }
+ },
+ {
+  "n": 126,
+  "question": "Which color is used for guide signs that tell you where you are, which way to go, and the distance?",
+  "options": {
+   "A": "Yellow",
+   "B": "Orange",
+   "C": "Green",
+   "D": "Brown"
+  },
+  "correct": "C",
+  "explanation": "Green is used for guide signs, which tell you where you are, which way to go, and the distance to your destination.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 47
+  }
+ },
+ {
+  "n": 127,
+  "question": "Which color is used for warning signs that alert you to dangers from road construction or maintenance projects?",
+  "options": {
+   "A": "Orange",
+   "B": "Blue",
+   "C": "Brown",
+   "D": "White"
+  },
+  "correct": "A",
+  "explanation": "Orange is used for warning signs related to construction and maintenance projects, alerting drivers to possible dangers ahead.",
+  "source": {
+   "section": "Traffic Sign Shapes and Colors",
+   "page": 47
+  }
+ },
+ {
+  "n": 128,
+  "question": "What does this sign mean?",
+  "options": {
+   "A": "Yield ahead",
+   "B": "Stop and come to a full and complete stop",
+   "C": "No passing zone begins",
+   "D": "Speed limit reduced ahead"
+  },
+  "correct": "B",
+  "explanation": "A stop sign is eight-sided, red with white letters, and requires a full and complete stop, waiting until crossing traffic and pedestrians have cleared before pulling forward.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 47
+  },
+  "sign": "stop_sign"
+ },
+ {
+  "n": 129,
+  "question": "What does this sign mean?",
+  "options": {
+   "A": "Slow down and yield the right-of-way to traffic in the road you are entering",
+   "B": "Come to a complete stop at all times",
+   "C": "No U-turn permitted",
+   "D": "One-way traffic ahead"
+  },
+  "correct": "A",
+  "explanation": "A yield sign is a downward-pointing red-and-white triangle meaning you must slow down and yield the right-of-way, stopping if necessary.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 47
+  },
+  "sign": "yield_sign_reg"
+ },
+ {
+  "n": 130,
+  "question": "What does this sign mean?",
+  "options": {
+   "A": "One-way traffic in the direction shown",
+   "B": "You may not enter this roadway from this direction",
+   "C": "Speed limit ahead",
+   "D": "Detour route begins"
+  },
+  "correct": "B",
+  "explanation": "A square sign with a white horizontal bar on a red circle is a Do Not Enter sign, marking roadway openings such as wrong-direction exit ramps that you must not enter.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 47
+  },
+  "sign": "do_not_enter"
+ },
+ {
+  "n": 131,
+  "question": "What does this sign mean?",
+  "options": {
+   "A": "You are traveling against the flow of traffic and must turn around",
+   "B": "The road ahead is closed for construction",
+   "C": "A one-way street begins ahead",
+   "D": "Passing is not allowed on this road"
+  },
+  "correct": "A",
+  "explanation": "A Wrong Way sign identifies a one-way street, ramp, or the wrong side of a divided highway; do not drive past it -- turn around.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 47
+  },
+  "sign": "wrongway_reg"
+ },
+ {
+  "n": 132,
+  "question": "What does this sign mean?",
+  "options": {
+   "A": "U-turns are prohibited here",
+   "B": "Left turns are prohibited here",
+   "C": "This is a two-way street",
+   "D": "Divided highway begins"
+  },
+  "correct": "A",
+  "explanation": "A No U-Turn sign prohibits making a U-turn at that location, and is especially posted where divided highways or expressways have an opening to the other side.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 48
+  },
+  "sign": "no_uturn"
+ },
+ {
+  "n": 133,
+  "question": "This sign at a traffic island or median tells drivers to do what?",
+  "options": {
+   "A": "Stop before the obstruction",
+   "B": "Keep to the side indicated by the arrow",
+   "C": "Merge left immediately",
+   "D": "The road narrows to one lane ahead"
+  },
+  "correct": "B",
+  "explanation": "A Keep Right sign tells you where to drive as you approach a traffic island, median, or other obstruction in the roadway -- you must drive to the side indicated by the arrow.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 48
+  },
+  "sign": "keep_right_reg"
+ },
+ {
+  "n": 134,
+  "question": "What does this sign indicate?",
+  "options": {
+   "A": "Parking is reserved for vehicles with disabled parking privileges",
+   "B": "This is a passenger loading zone only",
+   "C": "No parking at any time",
+   "D": "This is a taxi stand"
+  },
+  "correct": "A",
+  "explanation": "A disabled parking sign marks a space reserved for individuals with disabled parking privileges.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 48
+  },
+  "sign": "disabled_parking"
+ },
+ {
+  "n": 135,
+  "question": "What does this sign indicate?",
+  "options": {
+   "A": "The recommended speed on a curve",
+   "B": "The maximum speed that should be driven on this roadway",
+   "C": "The minimum speed required on this roadway",
+   "D": "The distance to the next town"
+  },
+  "correct": "B",
+  "explanation": "A speed limit sign shows the maximum speed that should be driven on that roadway.",
+  "source": {
+   "section": "Regulatory Signs",
+   "page": 48
+  },
+  "sign": "speed_limit_35"
+ },
+ {
+  "n": 136,
+  "question": "What does this sign warn drivers to do?",
+  "options": {
+   "A": "Slow down; a traffic signal is ahead",
+   "B": "Prepare for a railroad crossing",
+   "C": "Expect a reduction in lanes",
+   "D": "Watch for a school zone"
+  },
+  "correct": "A",
+  "explanation": "A Signal Ahead warning sign tells drivers that a traffic signal is ahead and to slow down and prepare to stop.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 49
+  },
+  "sign": "signal_ahead"
+ },
+ {
+  "n": 137,
+  "question": "What does this sign warn drivers about?",
+  "options": {
+   "A": "A school zone ahead",
+   "B": "A reduction in the number of travel lanes ahead",
+   "C": "A divided highway begins",
+   "D": "The road becomes a dead end"
+  },
+  "correct": "B",
+  "explanation": "This sign, used on multi-lane highways, warns of a reduction in the number of travel lanes ahead and to be prepared to change lanes or let others merge.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 49
+  },
+  "sign": "lane_reduction"
+ },
+ {
+  "n": 138,
+  "question": "What does this sign warn about?",
+  "options": {
+   "A": "A pedestrian crossing ahead",
+   "B": "A bicycle lane begins",
+   "C": "A parking area ahead",
+   "D": "A hospital zone"
+  },
+  "correct": "A",
+  "explanation": "This sign warns drivers to watch for people crossing and be prepared to slow down and stop; it may include an arrow plaque marking the exact crossing location.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 49
+  },
+  "sign": "pedestrian_crossing"
+ },
+ {
+  "n": 139,
+  "question": "What does this sign warn about?",
+  "options": {
+   "A": "School grounds are nearby; watch for children",
+   "B": "A hospital zone ahead",
+   "C": "A playground with no road access",
+   "D": "A speed bump ahead"
+  },
+  "correct": "A",
+  "explanation": "A School Zone sign warns that school grounds are nearby and to watch for children crossing or playing, being ready to stop and obey any crossing guard.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 49
+  },
+  "sign": "school_zone"
+ },
+ {
+  "n": 140,
+  "question": "What does this sign warn drivers to do?",
+  "options": {
+   "A": "Reduce speed because the pavement can be slippery when wet",
+   "B": "Prepare for gravel on the roadway",
+   "C": "Expect flooding ahead",
+   "D": "Prepare for a steep hill"
+  },
+  "correct": "A",
+  "explanation": "This sign warns that the pavement may be slippery when wet, so drivers should reduce speed and avoid hard braking or sudden direction changes.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 49
+  },
+  "sign": "slippery_wet"
+ },
+ {
+  "n": 141,
+  "question": "What does this sign warn drivers about?",
+  "options": {
+   "A": "A stop sign is ahead",
+   "B": "A yield sign is ahead",
+   "C": "A merge is ahead",
+   "D": "A speed limit change is ahead"
+  },
+  "correct": "A",
+  "explanation": "A Stop Ahead sign warns that a stop sign is coming up, so drivers should slow down and prepare to stop.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 49
+  },
+  "sign": "stop_ahead"
+ },
+ {
+  "n": 142,
+  "question": "What does this sign warn drivers about?",
+  "options": {
+   "A": "The highway ahead splits into two one-way roadways divided by a median",
+   "B": "The road ends in a T-intersection",
+   "C": "A one-way street begins",
+   "D": "Two lanes merge into one"
+  },
+  "correct": "A",
+  "explanation": "A Divided Highway Begins sign warns that the road ahead splits into two separate one-way roadways divided by a median or divider; keep right.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 50
+  },
+  "sign": "divided_hwy_begins"
+ },
+ {
+  "n": 143,
+  "question": "What does this sign indicate?",
+  "options": {
+   "A": "You are approaching a curve and should reduce speed",
+   "B": "There is a bridge closure ahead",
+   "C": "You are entering a residential zone",
+   "D": "A merge lane ends ahead"
+  },
+  "correct": "A",
+  "explanation": "This curve warning sign tells drivers the road changes direction ahead, alerting them to slow down for a sharp curve or narrowing road.",
+  "source": {
+   "section": "Warning Signs",
+   "page": 50
+  },
+  "sign": "curve_right"
+ },
+ {
+  "n": 144,
+  "question": "What does this sign tell drivers?",
+  "options": {
+   "A": "An alternate route has been established because a road ahead is closed",
+   "B": "You are entering a school zone",
+   "C": "This is a scenic route",
+   "D": "A toll booth is ahead"
+  },
+  "correct": "A",
+  "explanation": "A Detour sign marks the beginning of an alternate route established because a road ahead has been closed.",
+  "source": {
+   "section": "Guide and Work Zone Signs",
+   "page": 51
+  },
+  "sign": "detour_sign"
+ },
+ {
+  "n": 145,
+  "question": "What does this sign warn drivers about?",
+  "options": {
+   "A": "A flag person ahead is directing traffic through a work zone",
+   "B": "A pedestrian crossing ahead",
+   "C": "A school crossing guard ahead",
+   "D": "A construction detour with no worker present"
+  },
+  "correct": "A",
+  "explanation": "A Flag Person sign warns that a flagger is ahead directing traffic through a work zone; drivers must always follow the flagger's directions.",
+  "source": {
+   "section": "Guide and Work Zone Signs",
+   "page": 51
+  },
+  "sign": "flag_person_reg"
+ },
+ {
+  "n": 146,
+  "question": "What does this sign warn drivers about?",
+  "options": {
+   "A": "You are approaching a railroad crossing",
+   "B": "You are approaching a bridge",
+   "C": "You are approaching a tunnel",
+   "D": "You are approaching a weigh station"
+  },
+  "correct": "A",
+  "explanation": "This round yellow sign with a black RR and an X symbol is placed along the road to warn drivers that a railroad crossing lies ahead.",
+  "source": {
+   "section": "Guide and Work Zone Signs",
+   "page": 52
+  },
+  "sign": "rr_round_warning"
+ },
+ {
+  "n": 147,
+  "question": "What does the white, X-shaped 'crossbuck' sign at a railroad crossing require drivers to do?",
+  "options": {
+   "A": "Speed up to clear the crossing before a train arrives",
+   "B": "Yield to any approaching train, the same as a yield sign",
+   "C": "It is purely informational and requires no action",
+   "D": "Stop only if a train is visible"
+  },
+  "correct": "B",
+  "explanation": "The railroad crossbuck sign has the same meaning as a yield sign -- drivers must yield to any crossing train.",
+  "source": {
+   "section": "Guide and Work Zone Signs",
+   "page": 52
+  },
+  "sign": "rr_crossbuck"
+ },
+ {
+  "n": 148,
+  "question": "At a railroad crossing with gates and flashing lights, what must a driver do when the lights begin to flash?",
+  "options": {
+   "A": "Speed up to cross before the gate lowers",
+   "B": "Stop and remain stopped until the gates rise and the lights stop flashing",
+   "C": "Drive around the lowered gate if no train is visible",
+   "D": "Only bicycles are required to stop"
+  },
+  "correct": "B",
+  "explanation": "When gate lights begin to flash, drivers must stop and remain stopped until the gates are raised and the lights stop flashing; never attempt to drive around a lowered gate.",
+  "source": {
+   "section": "Guide and Work Zone Signs",
+   "page": 52
+  },
+  "sign": "rr_gate"
+ }
+]

@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CT Permit Practice</title>
+<meta name="description" content="Unofficial practice questions for the Connecticut learner's permit knowledge test, written from the Connecticut Driver's Manual. Works offline. No sign-in, no tracking.">
+<meta name="theme-color" content="#1D6B45">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{
+  --paper:#F6F5F1; --card:#FFFFFF; --ink:#22272B; --ink-soft:#5A625F;
+  --line:#E0DED6; --green:#1D6B45; --green-soft:#E3EFE7; --green-ink:#14522F;
+  --red:#BC3A31; --red-soft:#F7E5E2; --red-ink:#8E2A22;
+  --yellow:#F2C230; --yellow-soft:#FBF3D9;
+  --chip:#EDEBE4; --focus:#1D6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#181B1E; --card:#22262A; --ink:#E9E7E0; --ink-soft:#9BA39E;
+    --line:#373C41; --green:#4CAE7E; --green-soft:#1E3229; --green-ink:#8FD4AE;
+    --red:#E06B5F; --red-soft:#3A2422; --red-ink:#F0A79D;
+    --yellow:#E5BA3A; --yellow-soft:#332B14;
+    --chip:#2C3135; --focus:#4CAE7E;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#181B1E; --card:#22262A; --ink:#E9E7E0; --ink-soft:#9BA39E;
+  --line:#373C41; --green:#4CAE7E; --green-soft:#1E3229; --green-ink:#8FD4AE;
+  --red:#E06B5F; --red-soft:#3A2422; --red-ink:#F0A79D;
+  --yellow:#E5BA3A; --yellow-soft:#332B14;
+  --chip:#2C3135; --focus:#4CAE7E;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper); color:var(--ink); font:16px/1.55 "Public Sans",system-ui,sans-serif; margin:0; min-height:100vh; display:flex; flex-direction:column}
+.wrap{max-width:760px; margin:0 auto; padding:0 20px 40px; flex:1; width:100%}
+h1,h2,h3,.display{font-family:"Overpass","Public Sans",system-ui,sans-serif}
+h1{text-wrap:balance}
+button{font:inherit; cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--focus); outline-offset:2px}
+a{color:var(--green)}
+.skip-link{position:absolute; left:-9999px; top:0; background:var(--card); color:var(--ink); padding:10px 16px; border-radius:0 0 8px 0; z-index:20}
+.skip-link:focus{left:0}
+.visually-hidden{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
+
+/* top bar */
+.topbar{position:sticky; top:0; z-index:5; background:var(--paper); border-bottom:1px solid var(--line)}
+.topbar-in{max-width:760px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:14px}
+.route-mark{width:36px; height:36px; flex:none; border-radius:9px; background:var(--green); display:flex; align-items:center; justify-content:center}
+.route-mark svg{width:22px; height:22px}
+.topbar .t{font-family:"Overpass",sans-serif; font-weight:800; font-size:16px; letter-spacing:.01em}
+.topbar .sub{font-size:12.5px; color:var(--ink-soft)}
+.topbar .spacer{flex:1}
+.counter{font-variant-numeric:tabular-nums; font-size:13.5px; color:var(--ink-soft); white-space:nowrap}
+.scorechips{display:flex; gap:6px}
+.chip{font-size:12.5px; font-weight:600; padding:3px 10px; border-radius:999px; font-variant-numeric:tabular-nums}
+.chip.ok{background:var(--green-soft); color:var(--green-ink)}
+.chip.bad{background:var(--red-soft); color:var(--red-ink)}
+.progress{height:4px; background:var(--line)}
+.progress b{display:block; height:100%; background:var(--green); width:0; transition:width .25s ease}
+@media (prefers-reduced-motion: reduce){ .progress b{transition:none} }
+@media (max-width:480px){
+  .topbar-in{flex-wrap:wrap; row-gap:8px}
+  .topbar-in .spacer{flex-basis:100%; height:0}
+  .topbar .t{font-size:15px}
+  .topbar .sub{font-size:12px}
+}
+
+/* start screen */
+.hero{padding:44px 0 8px}
+.hero-mark{width:56px; height:56px; border-radius:14px; background:var(--green); display:flex; align-items:center; justify-content:center; margin-bottom:18px}
+.hero-mark svg{width:34px; height:34px}
+.hero h1{font-size:clamp(26px,5vw,38px); line-height:1.14; margin:0 0 10px; font-weight:800}
+.hero p.lede{font-size:16.5px; color:var(--ink-soft); max-width:58ch; margin:0 0 8px}
+.factline{display:flex; flex-wrap:wrap; gap:8px 18px; margin:18px 0 26px; font-size:13.5px; color:var(--ink-soft)}
+.factline span b{color:var(--ink); font-variant-numeric:tabular-nums}
+.modes{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+@media (max-width:620px){ .modes{grid-template-columns:1fr} }
+.mode{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px 20px; text-align:left; color:var(--ink); display:flex; flex-direction:column; gap:8px}
+.mode:hover{border-color:var(--green)}
+.mode .mtitle{font-family:"Overpass",sans-serif; font-weight:800; font-size:19px}
+.mode .mdesc{font-size:14px; color:var(--ink-soft)}
+.mode .go{margin-top:auto; align-self:flex-start; font-weight:700; color:var(--green); font-size:14.5px}
+.srcnote{margin-top:26px; font-size:13px; color:var(--ink-soft); max-width:62ch; line-height:1.6}
+.resume{display:flex; align-items:center; justify-content:space-between; gap:16px; background:var(--card); border:1px solid var(--yellow); border-radius:10px; padding:14px 18px; margin:20px 0 0}
+.resume .rt{font-family:"Overpass",sans-serif; font-weight:800; font-size:14px}
+.resume .rd{font-size:13px; color:var(--ink-soft); margin-top:2px; font-variant-numeric:tabular-nums}
+.resume .ractions{display:flex; gap:8px; flex:none}
+.resume .btn{padding:9px 16px; font-size:14px}
+.resume .btn.ghost{border-color:var(--line); color:var(--ink-soft)}
+@media (max-width:480px){ .resume{flex-direction:column; align-items:flex-start} .resume .ractions{width:100%} .resume .ractions .btn{flex:1} }
+
+/* question card */
+.qhead{display:flex; align-items:baseline; gap:10px; margin:30px 0 6px; flex-wrap:wrap}
+.qnum{font-family:"Overpass",sans-serif; font-weight:800; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft)}
+.qcard{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:26px 26px 22px}
+.qtext{font-family:"Overpass",sans-serif; font-weight:700; font-size:21px; line-height:1.3; margin:0 0 18px; text-wrap:balance}
+.signbox{display:flex; justify-content:center; margin:2px 0 22px}
+.signbox svg{max-width:190px; height:auto; display:block}
+.opts{display:flex; flex-direction:column; gap:10px}
+.opt{display:flex; gap:12px; align-items:flex-start; width:100%; text-align:left; background:var(--paper); border:1.5px solid var(--line); border-radius:8px; padding:12px 14px; color:var(--ink); line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--green)}
+.opt:disabled{cursor:default}
+.opt .key{flex:none; width:26px; height:26px; border-radius:6px; background:var(--chip); font-family:"Overpass",sans-serif; font-weight:800; font-size:14px; display:grid; place-items:center; margin-top:1px}
+.opt.correct{border-color:var(--green); background:var(--green-soft)}
+.opt.correct .key{background:var(--green); color:#fff}
+.opt.wrong{border-color:var(--red); background:var(--red-soft)}
+.opt.wrong .key{background:var(--red); color:#fff}
+.opt.dim{opacity:.55}
+.verdict{display:flex; gap:10px; align-items:baseline; margin:18px 0 0; font-weight:700; font-family:"Overpass",sans-serif; font-size:16px}
+.verdict.ok{color:var(--green-ink)}
+.verdict.bad{color:var(--red-ink)}
+.expl{margin:10px 0 0; padding:14px 16px; border-left:3px solid var(--yellow); background:var(--yellow-soft); border-radius:0 8px 8px 0; font-size:14.5px; color:var(--ink)}
+.expl b{font-family:"Overpass",sans-serif; font-size:12px; letter-spacing:.08em; text-transform:uppercase; display:block; margin-bottom:4px; color:var(--ink-soft)}
+.expl .src{display:block; margin-top:8px; font-size:12.5px; color:var(--ink-soft); font-style:italic}
+.actions{display:flex; justify-content:flex-end; margin-top:18px}
+.btn{background:var(--green); color:#fff; border:none; border-radius:8px; font-weight:700; font-family:"Overpass",sans-serif; font-size:15.5px; padding:11px 26px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent; color:var(--green); border:1.5px solid var(--green)}
+.kbdhint{margin-top:14px; text-align:center; font-size:12px; color:var(--ink-soft)}
+.kbdhint kbd{background:var(--chip); border-radius:4px; padding:1px 6px; font-family:inherit}
+
+/* results */
+.result{padding-top:44px}
+.passband{border-radius:12px; padding:30px 28px; margin-bottom:22px; border:1px solid var(--line); background:var(--card)}
+.passband.pass{border-color:var(--green)}
+.passband.fail{border-color:var(--red)}
+.passband .label{font-family:"Overpass",sans-serif; font-weight:800; letter-spacing:.1em; font-size:13px; text-transform:uppercase}
+.passband.pass .label{color:var(--green-ink)}
+.passband.fail .label{color:var(--red-ink)}
+.passband .big{font-family:"Overpass",sans-serif; font-weight:800; font-size:clamp(34px,6vw,50px); line-height:1.05; margin:6px 0 4px; font-variant-numeric:tabular-nums}
+.passband .note{color:var(--ink-soft); font-size:14.5px; max-width:56ch}
+.result h2{font-size:20px; margin:30px 0 12px}
+.miss{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:10px}
+.miss .mq{font-weight:600; margin:0 0 8px}
+.miss .row{font-size:14px; margin:2px 0}
+.miss .row b{font-family:"Overpass",sans-serif}
+.miss .row.you b{color:var(--red-ink)}
+.miss .row.ans b{color:var(--green-ink)}
+.result .actions{justify-content:flex-start; gap:10px; margin-top:26px}
+.perfect{color:var(--ink-soft); font-size:15px}
+
+/* footer */
+.sitefoot{border-top:1px solid var(--line); margin-top:20px}
+.sitefoot-in{max-width:760px; margin:0 auto; padding:22px 20px; font-size:12.5px; color:var(--ink-soft); line-height:1.7}
+.sitefoot-in a{color:var(--ink-soft); text-decoration:underline}
+.sitefoot-links{display:flex; gap:14px; flex-wrap:wrap; margin-top:6px}
+
+.loading{padding:60px 0; text-align:center; color:var(--ink-soft)}
+.errbox{padding:40px 0; text-align:center}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="topbar" id="topbar" hidden>
+  <div class="topbar-in">
+    <div class="route-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 19 L11 6 L13 6 L16 19 Z" fill="#fff"/><rect x="11.2" y="8.2" width="1.6" height="2.2" rx="0.6" fill="#1D6B45"/><rect x="11.2" y="11.8" width="1.6" height="2.2" rx="0.6" fill="#1D6B45"/><rect x="11.2" y="15.4" width="1.6" height="1.8" rx="0.6" fill="#1D6B45"/></svg></div>
+    <div>
+      <div class="t">CT Permit Practice</div>
+      <div class="sub" id="modeLabel"></div>
+    </div>
+    <div class="spacer"></div>
+    <div class="scorechips" role="status" aria-live="polite" aria-atomic="true"><span class="chip ok" id="chipOk">0 right</span><span class="chip bad" id="chipBad">0 wrong</span></div>
+    <div class="counter">Question <span id="counter"></span></div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Quiz progress" id="progressWrap" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><b id="progressBar"></b></div>
+</div>
+
+<main id="main" class="wrap">
+  <div id="screen"></div>
+</main>
+
+<footer class="sitefoot">
+  <div class="sitefoot-in">
+    <div>Not affiliated with or endorsed by the Connecticut DMV. Always study the official <em>Connecticut Driver's Manual</em>. Questions on this site are written from the manual's <strong>Revised March 2023</strong> edition &mdash; check ct.gov/dmv for the current edition before your exam.</div>
+    <div class="sitefoot-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="https://portal.ct.gov/dmv" target="_blank" rel="noopener">Official CT DMV site</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/signs.js"></script>
+<script>
+/* ---- state ---- */
+const PASS_NEEDED = 20, TEST_SIZE = 25;
+const STORE_KEY = 'ctpermit-progress-v2';
+let ALL_QUESTIONS = [];
+let mode = null;        // 'test' | 'study'
+let deck = [];
+let idx = 0;
+let nCorrect = 0, nWrong = 0;
+let answered = false;
+let missed = [];
+
+const $ = id => document.getElementById(id);
+const screen = $('screen');
+
+function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+/* Build a copy of a question with its four options reshuffled into new
+   A/B/C/D slots, so the correct letter's position varies run to run. */
+function shuffleOptions(q){
+  const letters = ['A','B','C','D'];
+  const texts = letters.map(L => q.options[L]);
+  const order = shuffle([0,1,2,3]);
+  const newOptions = {};
+  let newCorrect = 'A';
+  order.forEach((origIdx, slot) => {
+    const L = letters[slot];
+    newOptions[L] = texts[origIdx];
+    if (letters[origIdx] === q.correct) newCorrect = L;
+  });
+  return Object.assign({}, q, {options: newOptions, correct: newCorrect});
+}
+
+/* ---- progress autosave, so a reload never loses a run ---- */
+function saveProgress(){
+  try{
+    localStorage.setItem(STORE_KEY, JSON.stringify({
+      mode, idx, nCorrect, nWrong,
+      deck: deck.map(q => ({n:q.n, options:q.options, correct:q.correct})),
+      missed: missed.map(m => ({n:m.q.n, chosen:m.chosen, options:m.q.options, correct:m.q.correct}))
+    }));
+  }catch(e){}
+}
+function clearProgress(){ try{ localStorage.removeItem(STORE_KEY); }catch(e){} }
+function loadProgress(){
+  try{
+    const raw = localStorage.getItem(STORE_KEY);
+    if (!raw) return null;
+    const d = JSON.parse(raw);
+    if (!d || !Array.isArray(d.deck) || !d.deck.length || typeof d.idx !== 'number') return null;
+    if (d.idx < 0 || d.idx >= d.deck.length) return null;
+    return d;
+  }catch(e){ return null; }
+}
+
+function showLoading(){
+  screen.innerHTML = `<div class="loading">Loading question bank&hellip;</div>`;
+}
+
+function showLoadError(err){
+  console.error('Failed to load questions.json:', err);
+  screen.innerHTML = `
+  <div class="errbox">
+    <p class="qtext" style="font-size:17px">Couldn't load the question bank.</p>
+    <p style="color:var(--ink-soft); font-size:14px; margin:0 0 18px">Check your connection and try again. If you've used this app before, it may still work offline.</p>
+    <button class="btn" id="retryLoad">Try again</button>
+  </div>`;
+  $('retryLoad').addEventListener('click', init);
+}
+
+function showStart(){
+  mode=null; $('topbar').hidden = true;
+  const saved = loadProgress();
+  const resumeBlock = saved ? `
+    <div class="resume">
+      <div>
+        <div class="rt">Unfinished session found</div>
+        <div class="rd">${saved.mode==='test'?'Real test':'Study mode'} &middot; you stopped at question ${saved.idx+1} of ${saved.deck.length}</div>
+      </div>
+      <div class="ractions">
+        <button class="btn" id="resumeBtn">Resume &rarr;</button>
+        <button class="btn ghost" id="discardBtn">Discard</button>
+      </div>
+    </div>` : '';
+  screen.innerHTML = `
+  <div class="hero">
+    <div class="hero-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 19 L11 6 L13 6 L16 19 Z" fill="#fff"/><rect x="11.2" y="8.2" width="1.6" height="2.2" rx="0.6" fill="#1D6B45"/><rect x="11.2" y="11.8" width="1.6" height="2.2" rx="0.6" fill="#1D6B45"/><rect x="11.2" y="15.4" width="1.6" height="1.8" rx="0.6" fill="#1D6B45"/></svg></div>
+    <h1>Get ready for the Connecticut learner's permit test.</h1>
+    <p class="lede">${ALL_QUESTIONS.length} original practice questions written from the <em>Connecticut Driver's Manual</em>, each with an explanation and the manual page it comes from &mdash; including illustrated road-sign questions. Works offline once loaded; nothing you do here is sent anywhere.</p>
+    ${resumeBlock}
+    <div class="factline">
+      <span>CT knowledge test: <b>${TEST_SIZE}</b> questions</span>
+      <span>Needed to pass: <b>${PASS_NEEDED} of ${TEST_SIZE}</b> (80%)</span>
+      <span>Question bank: <b>${ALL_QUESTIONS.length}</b></span>
+    </div>
+    <div class="modes">
+      <button class="mode" id="startTest">
+        <span class="mtitle">Real test</span>
+        <span class="mdesc">${TEST_SIZE} random questions in random order, options shuffled &mdash; just like the real DMV knowledge test. Pass at ${PASS_NEEDED} correct.</span>
+        <span class="go">Start test &rarr;</span>
+      </button>
+      <button class="mode" id="startStudy">
+        <span class="mtitle">Study all ${ALL_QUESTIONS.length}</span>
+        <span class="mdesc">Work through the full bank in manual order with instant feedback, explanations, and the source page for every answer.</span>
+        <span class="go">Start studying &rarr;</span>
+      </button>
+    </div>
+    <p class="srcnote">Written from the official <em>Connecticut Driver's Manual</em> (Revised March 2023). This is an independent study tool, not affiliated with or endorsed by the Connecticut DMV &mdash; always confirm against the current manual at <a href="https://portal.ct.gov/dmv" target="_blank" rel="noopener">portal.ct.gov/dmv</a> before your exam.</p>
+  </div>`;
+  $('startTest').addEventListener('click', ()=>begin('test'));
+  $('startStudy').addEventListener('click', ()=>begin('study'));
+  if (saved){
+    $('resumeBtn').addEventListener('click', ()=>resume(saved));
+    $('discardBtn').addEventListener('click', ()=>{ clearProgress(); showStart(); });
+  }
+}
+
+function begin(m){
+  mode = m;
+  if (m === 'test'){
+    deck = shuffle(ALL_QUESTIONS).slice(0, TEST_SIZE).map(shuffleOptions);
+  } else {
+    deck = ALL_QUESTIONS.slice(); // manual order, options as written
+  }
+  idx = 0; nCorrect = 0; nWrong = 0; missed = [];
+  $('topbar').hidden = false;
+  $('modeLabel').textContent = m==='test' ? `Real test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
+  updateBar();
+  showQuestion();
+  window.scrollTo(0,0);
+}
+
+function resume(saved){
+  const byN = new Map(ALL_QUESTIONS.map(q=>[q.n,q]));
+  const rebuilt = saved.deck.map(d => {
+    const base = byN.get(d.n);
+    if (!base) return null;
+    return Object.assign({}, base, {options:d.options, correct:d.correct});
+  });
+  if (rebuilt.some(x=>!x) || saved.idx >= rebuilt.length){ clearProgress(); return showStart(); }
+  mode = saved.mode; deck = rebuilt;
+  idx = saved.idx; nCorrect = saved.nCorrect||0; nWrong = saved.nWrong||0;
+  missed = (saved.missed||[]).map(m => {
+    const base = byN.get(m.n);
+    if (!base) return null;
+    return {q: Object.assign({}, base, {options:m.options, correct:m.correct}), chosen:m.chosen};
+  }).filter(Boolean);
+  $('topbar').hidden = false;
+  $('modeLabel').textContent = mode==='test' ? `Real test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
+  showQuestion();
+  window.scrollTo(0,0);
+}
+
+function updateBar(){
+  $('chipOk').textContent = `${nCorrect} right`;
+  $('chipBad').textContent = `${nWrong} wrong`;
+  $('counter').textContent = `${Math.min(idx+1, deck.length)} of ${deck.length}`;
+  const pct = deck.length ? (idx/deck.length*100) : 0;
+  $('progressBar').style.width = pct+'%';
+  $('progressWrap').setAttribute('aria-valuenow', String(Math.round(pct)));
+}
+
+function showQuestion(){
+  try{
+    answered = false;
+    const q = deck[idx];
+    if (!q) throw new Error('no question at index '+idx);
+    const letters = Object.keys(q.options);
+    const srcLine = q.source ? `${esc(q.source.section)}, p.${q.source.page}` : '';
+    screen.innerHTML = `
+    <div class="qhead"><span class="qnum">Question ${idx+1} of ${deck.length}</span></div>
+    <div class="qcard">
+      <h2 class="qtext" id="qtext">${esc(q.question)}${/[?.!]$/.test(q.question.trim())?'':' …'}</h2>
+      ${q.sign && typeof SIGNS !== 'undefined' && SIGNS[q.sign] ? `<div class="signbox">${SIGNS[q.sign]}</div>` : ''}
+      <div class="opts" role="radiogroup" aria-labelledby="qtext" id="opts">
+        ${letters.map(L=>`<button class="opt" role="radio" aria-checked="false" data-l="${L}"><span class="key" aria-hidden="true">${L}</span><span>${esc(q.options[L])}</span></button>`).join('')}
+      </div>
+      <div id="feedback" aria-live="polite"></div>
+      <div class="actions" id="actions"></div>
+    </div>
+    <p class="kbdhint">Press <kbd>A</kbd>&ndash;<kbd>D</kbd> to answer, <kbd>Enter</kbd> for the next question.</p>`;
+    document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.l)));
+    updateBar();
+    saveProgress();
+  }catch(err){ showRecovery(err); }
+}
+
+function showRecovery(err){
+  console.error('Quiz render error:', err);
+  screen.innerHTML = `
+  <div class="qcard" style="text-align:center">
+    <p class="qtext" style="font-size:17px">Something went wrong showing this question.</p>
+    <p style="color:var(--ink-soft); font-size:14px; margin:0 0 18px">Your progress is saved &mdash; you're at question ${idx+1} of ${deck.length}.</p>
+    <div class="actions" style="justify-content:center; gap:10px">
+      <button class="btn" id="retryBtn">Try again</button>
+      <button class="btn ghost" id="skipBtn">Skip this question</button>
+    </div>
+  </div>`;
+  $('retryBtn').addEventListener('click', showQuestion);
+  $('skipBtn').addEventListener('click', ()=>{ if (idx < deck.length-1){ idx++; showQuestion(); } else { showResults(); } });
+}
+
+function choose(L){
+  try{
+    if (answered) return;
+    answered = true;
+    const q = deck[idx];
+    const right = L === q.correct;
+    if (right) nCorrect++; else { nWrong++; missed.push({q, chosen:L}); }
+    document.querySelectorAll('.opt').forEach(b=>{
+      b.disabled = true;
+      const l = b.dataset.l;
+      b.setAttribute('aria-checked', l===L ? 'true' : 'false');
+      if (l === q.correct) b.classList.add('correct');
+      else if (l === L) b.classList.add('wrong');
+      else b.classList.add('dim');
+    });
+    const srcLine = q.source ? `<span class="src">Source: ${esc(q.source.section)}, p.${q.source.page}</span>` : '';
+    $('feedback').innerHTML = `
+      <div class="verdict ${right?'ok':'bad'}">${right?'Correct.':'Not quite — the answer is '+q.correct+'.'}</div>
+      <div class="expl"><b>Why</b>${esc(q.explanation)}${srcLine}</div>`;
+    const last = idx === deck.length-1;
+    $('actions').innerHTML = `<button class="btn" id="nextBtn">${last?'See results':'Next question'}</button>`;
+    $('nextBtn').addEventListener('click', next);
+    $('nextBtn').focus({preventScroll:true});
+    // disabling the previously-focused option can cause the browser to
+    // shift focus away asynchronously right after this call; reassert it.
+    setTimeout(() => { const nb = $('nextBtn'); if (nb && document.activeElement !== nb) nb.focus({preventScroll:true}); }, 0);
+    updateBar();
+    saveProgress();
+  }catch(err){ showRecovery(err); }
+}
+
+function next(){
+  try{
+    if (idx === deck.length-1) return showResults();
+    idx++;
+    showQuestion();
+    window.scrollTo({top:0});
+  }catch(err){ showRecovery(err); }
+}
+
+function showResults(){
+  idx = deck.length; updateBar();
+  clearProgress();
+  $('progressBar').style.width = '100%';
+  const total = deck.length;
+  const pct = Math.round(nCorrect/total*100);
+  const passed = mode==='test' ? nCorrect >= PASS_NEEDED : pct >= 80;
+  const label = mode==='test' ? (passed?'You passed':'Not yet') : 'Study session complete';
+  const note = mode==='test'
+    ? (passed ? `You&rsquo;d pass the real thing: Connecticut requires ${PASS_NEEDED} of ${TEST_SIZE}. Take it a few more times until passing feels routine.`
+              : `Connecticut requires ${PASS_NEEDED} of ${TEST_SIZE} (80%). Review your misses below, then take another test.`)
+    : `Across the full bank you scored ${pct}%. The real test samples ${TEST_SIZE} questions like these; you pass at 80%.`;
+  screen.innerHTML = `
+  <div class="result">
+    <div class="passband ${mode==='test' ? (passed?'pass':'fail') : (pct>=80?'pass':'fail')}">
+      <div class="label">${label}</div>
+      <div class="big">${nCorrect} / ${total}</div>
+      <div class="note">${note}</div>
+    </div>
+    ${missed.length ? `<h2>Questions you missed (${missed.length})</h2>` + missed.map(m=>`
+      <div class="miss">
+        <p class="mq">${esc(m.q.question)}</p>
+        ${m.q.sign && typeof SIGNS !== 'undefined' && SIGNS[m.q.sign] ? `<div class="signbox" style="margin:6px 0 12px">${SIGNS[m.q.sign].replace('<svg','<svg style="max-width:110px"')}</div>` : ''}
+        <p class="row you">Your answer &mdash; <b>${m.chosen}.</b> ${esc(m.q.options[m.chosen])}</p>
+        <p class="row ans">Correct &mdash; <b>${m.q.correct}.</b> ${esc(m.q.options[m.q.correct])}</p>
+      </div>`).join('') : `<p class="perfect">No misses. Nothing to review.</p>`}
+    <div class="actions">
+      <button class="btn" id="again">${mode==='test'?'Take another test':'Study again'}</button>
+      <button class="btn ghost" id="home">Back to start</button>
+    </div>
+  </div>`;
+  $('again').addEventListener('click', ()=>begin(mode));
+  $('home').addEventListener('click', showStart);
+  window.scrollTo(0,0);
+}
+
+document.addEventListener('keydown', e=>{
+  if (!mode) return;
+  const k = e.key.toUpperCase();
+  if (!answered && ['A','B','C','D'].includes(k) && deck[idx] && deck[idx].options[k]) choose(k);
+  else if (answered && (e.key==='Enter' || e.key===' ')) { e.preventDefault(); next(); }
+});
+
+window.addEventListener('error', e=>{ if (mode && deck.length) showRecovery(e.error || e.message); });
+window.addEventListener('unhandledrejection', e=>{ if (mode && deck.length) showRecovery(e.reason); });
+
+async function init(){
+  showLoading();
+  try{
+    const res = await fetch('questions.json', {cache:'no-cache'});
+    if (!res.ok) throw new Error('HTTP '+res.status);
+    ALL_QUESTIONS = await res.json();
+    showStart();
+  }catch(err){
+    showLoadError(err);
+  }
+}
+
+if ('serviceWorker' in navigator){
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(()=>{});
+  });
+}
+
+init();
+</script>
+</body>
+</html>

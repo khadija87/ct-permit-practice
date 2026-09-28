@@ -1,0 +1,12 @@
+# Working materials used to write the question bank -- not for redistribution.
+# (The manual's own text stays out of the published site; only original
+# question wording + page citations do.)
+ct-drivers-manual.pdf
+manual_pages.json
+manual_annotated.txt
+verify_report.json
+verify_report.txt
+
+# OS / editor cruft
+.DS_Store
+*.swp
