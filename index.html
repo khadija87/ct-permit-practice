@@ -12,28 +12,31 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@700;800;900&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <style>
+/* Deliberately a single, light theme -- the actual portal.ct.gov site has
+   no dark mode, and this app is styled to match it, so it does not follow
+   the visitor's OS/browser dark-mode preference either.
+   Every value below was read directly out of portal.ct.gov/dmv's own
+   stylesheet (components.min.css) or its live computed styles -- none of
+   it is picked from memory. Tint/shade variants are derived from those
+   exact verified colors with color-mix(), not separately chosen hexes:
+     body            -> background-color:#fff              => --paper/--card
+     body text        -> color:#2d2c2c (measured on a <p>)   => --ink
+     .text-muted       -> color:#6c757d                      => --ink-soft
+     most common border-> #d0cfcf                            => --line
+     header/nav/buttons -> background-color:#09538b          => --blue
+     real light-blue bg -> background:#e0f2ff                 => --blue-soft
+     recurring dark blue -> color/background:#053756          => --blue-ink
+     .text-success      -> color:#28a745 (Bootstrap $success) => --green
+     .text-danger        -> color:#dc3545 (Bootstrap $danger) => --red
+     gray-200 utility    -> color:#e9ecef                     => --chip
+*/
 :root{
-  --paper:#F3F6F8; --card:#FFFFFF; --ink:#1B2026; --ink-soft:#57626D;
-  --line:#D7DEE5; --blue:#09538B; --blue-soft:#E3EDF5; --blue-ink:#063D68;
-  --green:#1E7A4C; --green-soft:#E4F3EA; --green-ink:#155C39;
-  --red:#B3261E; --red-soft:#FAE6E4; --red-ink:#7D1B15;
-  --chip:#E9EDF1; --focus:#09538B;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --paper:#121820; --card:#1B232C; --ink:#E7ECF1; --ink-soft:#93A1AE;
-    --line:#2E3A46; --blue:#6BA9DD; --blue-soft:#1C2E3E; --blue-ink:#AAD2F0;
-    --green:#4FAE7C; --green-soft:#1B2E24; --green-ink:#8FD9B4;
-    --red:#E0776D; --red-soft:#3A211F; --red-ink:#F2ABA3;
-    --chip:#26313C; --focus:#6BA9DD;
-  }
-}
-:root[data-theme="dark"]{
-  --paper:#121820; --card:#1B232C; --ink:#E7ECF1; --ink-soft:#93A1AE;
-  --line:#2E3A46; --blue:#6BA9DD; --blue-soft:#1C2E3E; --blue-ink:#AAD2F0;
-  --green:#4FAE7C; --green-soft:#1B2E24; --green-ink:#8FD9B4;
-  --red:#E0776D; --red-soft:#3A211F; --red-ink:#F2ABA3;
-  --chip:#26313C; --focus:#6BA9DD;
+  --paper:#FFFFFF; --card:#FFFFFF; --ink:#2D2C2C; --ink-soft:#6C757D;
+  --line:#D0CFCF; --blue:#09538B; --blue-soft:#E0F2FF; --blue-ink:#053756;
+  --green:#28A745; --green-soft:color-mix(in srgb, var(--green) 15%, white); --green-ink:var(--green);
+  --red:#DC3545; --red-soft:color-mix(in srgb, var(--red) 15%, white); --red-ink:var(--red);
+  --chip:#E9ECEF; --focus:#09538B;
+  color-scheme:light;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}

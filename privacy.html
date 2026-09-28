@@ -10,11 +10,10 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@700;800&family=Karla:wght@400;500;600&display=swap">
 <style>
-:root{ --paper:#F3F6F8; --card:#FFFFFF; --ink:#1B2026; --ink-soft:#57626D; --line:#D7DEE5; --blue:#09538B; }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){ --paper:#121820; --card:#1B232C; --ink:#E7ECF1; --ink-soft:#93A1AE; --line:#2E3A46; --blue:#6BA9DD; }
-}
-:root[data-theme="dark"]{ --paper:#121820; --card:#1B232C; --ink:#E7ECF1; --ink-soft:#93A1AE; --line:#2E3A46; --blue:#6BA9DD; }
+/* Deliberately light-only, matching portal.ct.gov (which has no dark mode).
+   Values read directly from portal.ct.gov/dmv's own CSS -- see index.html
+   for the source of each one. */
+:root{ --paper:#FFFFFF; --card:#FFFFFF; --ink:#2D2C2C; --ink-soft:#6C757D; --line:#D0CFCF; --blue:#09538B; color-scheme:light; }
 *{box-sizing:border-box}
 body{background:var(--paper); color:var(--ink); font:16px/1.65 "Karla",system-ui,sans-serif; margin:0}
 .wrap{max-width:640px; margin:0 auto; padding:44px 20px 60px}
