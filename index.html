@@ -119,9 +119,14 @@ a{color:var(--green)}
 .expl b{font-family:"Overpass",sans-serif; font-size:12px; letter-spacing:.08em; text-transform:uppercase; display:block; margin-bottom:4px; color:var(--ink-soft)}
 .expl .src{display:block; margin-top:8px; font-size:12.5px; color:var(--ink-soft); font-style:italic}
 .actions{display:flex; justify-content:flex-end; margin-top:18px}
+.actions.navrow{justify-content:space-between}
 .btn{background:var(--green); color:#fff; border:none; border-radius:8px; font-weight:700; font-family:"Overpass",sans-serif; font-size:15.5px; padding:11px 26px}
-.btn:hover{filter:brightness(1.08)}
+.btn:hover:not(:disabled){filter:brightness(1.08)}
+.btn:disabled{opacity:.35; cursor:not-allowed}
 .btn.ghost{background:transparent; color:var(--green); border:1.5px solid var(--green)}
+.btn.ghost:disabled{color:var(--ink-soft); border-color:var(--line)}
+.homebtn{background:transparent; border:1px solid var(--line); color:var(--ink-soft); font-size:12.5px; font-weight:600; padding:6px 12px; border-radius:6px; white-space:nowrap}
+.homebtn:hover{border-color:var(--green); color:var(--green)}
 .kbdhint{margin-top:14px; text-align:center; font-size:12px; color:var(--ink-soft)}
 .kbdhint kbd{background:var(--chip); border-radius:4px; padding:1px 6px; font-family:inherit}
 
@@ -166,6 +171,8 @@ a{color:var(--green)}
       <div class="sub" id="modeLabel"></div>
     </div>
     <div class="spacer"></div>
+    <button class="homebtn" id="homeBtn">&larr; Home</button>
+    <button class="homebtn" id="restartBtn">Restart</button>
     <div class="scorechips" role="status" aria-live="polite" aria-atomic="true"><span class="chip ok" id="chipOk">0 right</span><span class="chip bad" id="chipBad">0 wrong</span></div>
     <div class="counter">Question <span id="counter"></span></div>
   </div>
@@ -190,13 +197,13 @@ a{color:var(--green)}
 <script>
 /* ---- state ---- */
 const PASS_NEEDED = 20, TEST_SIZE = 25;
-const STORE_KEY = 'ctpermit-progress-v2';
+const STORE_KEY = 'ctpermit-progress-v3';
 let ALL_QUESTIONS = [];
 let mode = null;        // 'test' | 'study'
 let deck = [];
 let idx = 0;
+let answers = [];       // per-question: null (unanswered) or the chosen letter
 let nCorrect = 0, nWrong = 0;
-let answered = false;
 let missed = [];
 
 const $ = id => document.getElementById(id);
@@ -225,7 +232,7 @@ function shuffleOptions(q){
 function saveProgress(){
   try{
     localStorage.setItem(STORE_KEY, JSON.stringify({
-      mode, idx, nCorrect, nWrong,
+      mode, idx, answers, nCorrect, nWrong,
       deck: deck.map(q => ({n:q.n, options:q.options, correct:q.correct})),
       missed: missed.map(m => ({n:m.q.n, chosen:m.chosen, options:m.q.options, correct:m.q.correct}))
     }));
@@ -239,6 +246,7 @@ function loadProgress(){
     const d = JSON.parse(raw);
     if (!d || !Array.isArray(d.deck) || !d.deck.length || typeof d.idx !== 'number') return null;
     if (d.idx < 0 || d.idx >= d.deck.length) return null;
+    if (!Array.isArray(d.answers) || d.answers.length !== d.deck.length) return null;
     return d;
   }catch(e){ return null; }
 }
@@ -265,7 +273,7 @@ function showStart(){
     <div class="resume">
       <div>
         <div class="rt">Unfinished session found</div>
-        <div class="rd">${saved.mode==='test'?'Manual-based test':'Study mode'} &middot; you stopped at question ${saved.idx+1} of ${saved.deck.length}</div>
+        <div class="rd">${saved.mode==='test'?"Based on CT Driver's Manual":'Study mode'} &middot; you stopped at question ${saved.idx+1} of ${saved.deck.length}</div>
       </div>
       <div class="ractions">
         <button class="btn" id="resumeBtn">Resume &rarr;</button>
@@ -285,8 +293,8 @@ function showStart(){
     </div>
     <div class="modes">
       <button class="mode" id="startTest">
-        <span class="mtitle">Manual-Based Test</span>
-        <span class="mdesc">${TEST_SIZE} random questions with shuffled answer choices, scored in the same ${TEST_SIZE}-question/${PASS_NEEDED}-to-pass format as Connecticut's knowledge test &mdash; based on the Driver's Manual, not an actual DMV test.</span>
+        <span class="mtitle">Based on CT Driver's Manual</span>
+        <span class="mdesc">${TEST_SIZE} random questions with shuffled answer choices, scored in the same ${TEST_SIZE}-question/${PASS_NEEDED}-to-pass format as Connecticut's knowledge test. Not an actual DMV test.</span>
         <span class="go">Start test &rarr;</span>
       </button>
       <button class="mode" id="startStudy">
@@ -313,11 +321,18 @@ function begin(m){
     deck = ALL_QUESTIONS.slice(); // manual order, options as written
   }
   idx = 0; nCorrect = 0; nWrong = 0; missed = [];
+  answers = new Array(deck.length).fill(null);
   $('topbar').hidden = false;
-  $('modeLabel').textContent = m==='test' ? `Manual-based test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
+  $('modeLabel').textContent = m==='test' ? `Based on CT Driver's Manual · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
   updateBar();
   showQuestion();
   window.scrollTo(0,0);
+}
+
+function restart(){
+  if (!mode) return;
+  if (!confirm('Restart from question 1? Your current progress in this session will be lost.')) return;
+  begin(mode);
 }
 
 function resume(saved){
@@ -329,14 +344,14 @@ function resume(saved){
   });
   if (rebuilt.some(x=>!x) || saved.idx >= rebuilt.length){ clearProgress(); return showStart(); }
   mode = saved.mode; deck = rebuilt;
-  idx = saved.idx; nCorrect = saved.nCorrect||0; nWrong = saved.nWrong||0;
+  idx = saved.idx; answers = saved.answers.slice(); nCorrect = saved.nCorrect||0; nWrong = saved.nWrong||0;
   missed = (saved.missed||[]).map(m => {
     const base = byN.get(m.n);
     if (!base) return null;
     return {q: Object.assign({}, base, {options:m.options, correct:m.correct}), chosen:m.chosen};
   }).filter(Boolean);
   $('topbar').hidden = false;
-  $('modeLabel').textContent = mode==='test' ? `Manual-based test · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
+  $('modeLabel').textContent = mode==='test' ? `Based on CT Driver's Manual · pass at ${PASS_NEEDED}/${TEST_SIZE}` : `Study mode · all ${ALL_QUESTIONS.length} questions`;
   showQuestion();
   window.scrollTo(0,0);
 }
@@ -352,24 +367,59 @@ function updateBar(){
 
 function showQuestion(){
   try{
-    answered = false;
     const q = deck[idx];
     if (!q) throw new Error('no question at index '+idx);
     const letters = Object.keys(q.options);
-    const srcLine = q.source ? `${esc(q.source.section)}, p.${q.source.page}` : '';
+    const chosen = answers[idx];           // null, or the letter picked earlier
+    const isAnswered = chosen !== null;
+
+    const optsHtml = letters.map(L=>{
+      let cls = 'opt', ariaChecked = 'false';
+      if (isAnswered){
+        if (L === q.correct) cls += ' correct';
+        else if (L === chosen) cls += ' wrong';
+        else cls += ' dim';
+        if (L === chosen) ariaChecked = 'true';
+      }
+      return `<button class="${cls}" role="radio" aria-checked="${ariaChecked}" data-l="${L}"${isAnswered?' disabled':''}><span class="key" aria-hidden="true">${L}</span><span>${esc(q.options[L])}</span></button>`;
+    }).join('');
+
+    let feedbackHtml = '';
+    if (isAnswered){
+      const right = chosen === q.correct;
+      const srcSpan = q.source ? `<span class="src">Source: ${esc(q.source.section)}, p.${q.source.page}</span>` : '';
+      feedbackHtml = `
+        <div class="verdict ${right?'ok':'bad'}">${right?'Correct.':'Not quite — the answer is '+q.correct+'.'}</div>
+        <div class="expl"><b>Why</b>${esc(q.explanation)}${srcSpan}</div>`;
+    }
+
+    const isLast = idx === deck.length-1;
+
     screen.innerHTML = `
     <div class="qhead"><span class="qnum">Question ${idx+1} of ${deck.length}</span></div>
     <div class="qcard">
       <h2 class="qtext" id="qtext">${esc(q.question)}${/[?.!]$/.test(q.question.trim())?'':' …'}</h2>
       ${q.sign && typeof SIGNS !== 'undefined' && SIGNS[q.sign] ? `<div class="signbox">${SIGNS[q.sign]}</div>` : ''}
-      <div class="opts" role="radiogroup" aria-labelledby="qtext" id="opts">
-        ${letters.map(L=>`<button class="opt" role="radio" aria-checked="false" data-l="${L}"><span class="key" aria-hidden="true">${L}</span><span>${esc(q.options[L])}</span></button>`).join('')}
+      <div class="opts" role="radiogroup" aria-labelledby="qtext" id="opts">${optsHtml}</div>
+      <div id="feedback" aria-live="polite">${feedbackHtml}</div>
+      <div class="actions navrow">
+        <button class="btn ghost" id="prevBtn"${idx===0?' disabled':''}>&larr; Previous</button>
+        <button class="btn" id="nextBtn"${isAnswered?'':' disabled'}>${isLast?'See results':'Next question'}</button>
       </div>
-      <div id="feedback" aria-live="polite"></div>
-      <div class="actions" id="actions"></div>
     </div>
-    <p class="kbdhint">Press <kbd>A</kbd>&ndash;<kbd>D</kbd> to answer, <kbd>Enter</kbd> for the next question.</p>`;
-    document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.l)));
+    <p class="kbdhint">Press <kbd>A</kbd>&ndash;<kbd>D</kbd> to answer, <kbd>Enter</kbd> for the next question, <kbd>Backspace</kbd> for the previous one.</p>`;
+
+    if (!isAnswered){
+      document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.l)));
+    }
+    $('prevBtn').addEventListener('click', prev);
+    $('nextBtn').addEventListener('click', next);
+    if (isAnswered){
+      $('nextBtn').focus({preventScroll:true});
+      // disabling the previously-focused option can cause the browser to
+      // shift focus away asynchronously right after this call; reassert it.
+      setTimeout(() => { const nb = $('nextBtn'); if (nb && document.activeElement !== nb) nb.focus({preventScroll:true}); }, 0);
+    }
     updateBar();
     saveProgress();
   }catch(err){ showRecovery(err); }
@@ -392,39 +442,29 @@ function showRecovery(err){
 
 function choose(L){
   try{
-    if (answered) return;
-    answered = true;
+    if (answers[idx] !== null) return; // already answered -- ignore stray clicks
     const q = deck[idx];
     const right = L === q.correct;
+    answers[idx] = L;
     if (right) nCorrect++; else { nWrong++; missed.push({q, chosen:L}); }
-    document.querySelectorAll('.opt').forEach(b=>{
-      b.disabled = true;
-      const l = b.dataset.l;
-      b.setAttribute('aria-checked', l===L ? 'true' : 'false');
-      if (l === q.correct) b.classList.add('correct');
-      else if (l === L) b.classList.add('wrong');
-      else b.classList.add('dim');
-    });
-    const srcLine = q.source ? `<span class="src">Source: ${esc(q.source.section)}, p.${q.source.page}</span>` : '';
-    $('feedback').innerHTML = `
-      <div class="verdict ${right?'ok':'bad'}">${right?'Correct.':'Not quite — the answer is '+q.correct+'.'}</div>
-      <div class="expl"><b>Why</b>${esc(q.explanation)}${srcLine}</div>`;
-    const last = idx === deck.length-1;
-    $('actions').innerHTML = `<button class="btn" id="nextBtn">${last?'See results':'Next question'}</button>`;
-    $('nextBtn').addEventListener('click', next);
-    $('nextBtn').focus({preventScroll:true});
-    // disabling the previously-focused option can cause the browser to
-    // shift focus away asynchronously right after this call; reassert it.
-    setTimeout(() => { const nb = $('nextBtn'); if (nb && document.activeElement !== nb) nb.focus({preventScroll:true}); }, 0);
-    updateBar();
-    saveProgress();
+    showQuestion(); // re-render in the answered/review state
   }catch(err){ showRecovery(err); }
 }
 
 function next(){
   try{
+    if (answers[idx] === null) return; // must answer (or already have) before moving on
     if (idx === deck.length-1) return showResults();
     idx++;
+    showQuestion();
+    window.scrollTo({top:0});
+  }catch(err){ showRecovery(err); }
+}
+
+function prev(){
+  try{
+    if (idx === 0) return;
+    idx--;
     showQuestion();
     window.scrollTo({top:0});
   }catch(err){ showRecovery(err); }
@@ -467,11 +507,16 @@ function showResults(){
 }
 
 document.addEventListener('keydown', e=>{
-  if (!mode) return;
+  if (!mode || !deck[idx]) return;
   const k = e.key.toUpperCase();
-  if (!answered && ['A','B','C','D'].includes(k) && deck[idx] && deck[idx].options[k]) choose(k);
-  else if (answered && (e.key==='Enter' || e.key===' ')) { e.preventDefault(); next(); }
+  const isAnswered = answers[idx] !== null;
+  if (!isAnswered && ['A','B','C','D'].includes(k) && deck[idx].options[k]) { choose(k); return; }
+  if (isAnswered && (e.key==='Enter' || e.key===' ')) { e.preventDefault(); next(); return; }
+  if ((e.key==='Backspace' || e.key==='ArrowLeft') && idx > 0) { e.preventDefault(); prev(); }
 });
+
+$('homeBtn').addEventListener('click', showStart);
+$('restartBtn').addEventListener('click', restart);
 
 window.addEventListener('error', e=>{ if (mode && deck.length) showRecovery(e.error || e.message); });
 window.addEventListener('unhandledrejection', e=>{ if (mode && deck.length) showRecovery(e.reason); });
