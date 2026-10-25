@@ -10,3 +10,6 @@ verify_report.txt
 # OS / editor cruft
 .DS_Store
 *.swp
+
+# Local preview config
+.claude/

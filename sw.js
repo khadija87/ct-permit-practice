@@ -6,7 +6,7 @@
 // they're online -- bump CACHE_VERSION on any content/behavior change so
 // old caches get swept in activate() below.
 
-const CACHE_VERSION = 'ctpermit-v3';
+const CACHE_VERSION = 'ctpermit-v4';
 const PRECACHE = [
   './',
   './index.html',
@@ -14,6 +14,10 @@ const PRECACHE = [
   './privacy.html',
   './manifest.webmanifest',
   './assets/signs.js',
+  './assets/fonts/lato-700.woff2',
+  './assets/fonts/lato-900.woff2',
+  './assets/fonts/karla.woff2',
+  './assets/fonts/karla-italic.woff2',
   './icons/icon-16.png',
   './icons/icon-32.png',
   './icons/icon-180.png',
@@ -39,7 +43,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return; // never touch the Google Fonts CSS/font requests over the network here
+  if (url.origin !== self.location.origin) return; // only handle same-origin requests
 
   event.respondWith(
     fetch(req)

@@ -8,8 +8,11 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@700;800&family=Karla:wght@400;500;600&display=swap">
 <style>
+@font-face{font-family:"Lato"; font-style:normal; font-weight:700; font-display:swap; src:url("assets/fonts/lato-700.woff2") format("woff2")}
+@font-face{font-family:"Lato"; font-style:normal; font-weight:800 900; font-display:swap; src:url("assets/fonts/lato-900.woff2") format("woff2")}
+@font-face{font-family:"Karla"; font-style:normal; font-weight:400 700; font-display:swap; src:url("assets/fonts/karla.woff2") format("woff2")}
+@font-face{font-family:"Karla"; font-style:italic; font-weight:400; font-display:swap; src:url("assets/fonts/karla-italic.woff2") format("woff2")}
 /* Deliberately light-only, matching portal.ct.gov (which has no dark mode).
    Values read directly from portal.ct.gov/dmv's own CSS -- see index.html
    for the source of each one. */
@@ -36,7 +39,7 @@ a{color:var(--blue)}
   <p>Your quiz progress (which question you're on, your score so far, and which questions you missed) is saved only in your own browser's local storage, on your own device. It is never transmitted anywhere. Clearing your browser's site data for this app, or using a private/incognito window, will erase it. If you use the app on a second device, that device keeps its own separate, unconnected copy.</p>
 
   <h2>What this app loads</h2>
-  <p>The app is a static set of files &mdash; HTML, the question bank, and simple graphics. It also loads one typeface from Google Fonts (fonts.googleapis.com / fonts.gstatic.com) the first time you open it, which is the only request made to a server other than the one hosting the app itself. After that first load, the app is designed to work offline.</p>
+  <p>The app is a static set of files &mdash; HTML, the question bank, and simple graphics. Its typefaces are bundled with the app, so it makes no requests to any server other than the one hosting it, and it is designed to work offline after the first load.</p>
 
   <h2>No accounts, no ads, no third-party trackers</h2>
   <p>There is nothing to sign up for. The app does not display ads, does not include advertising or analytics SDKs, and does not share, sell, or transmit any information about how you use it.</p>
