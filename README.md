@@ -20,7 +20,7 @@ build_questions.py        the script that generated questions.json (kept for pro
                            every question's wording, options, and explanation are original,
                            written by hand from the manual; nothing here is copy-pasted
                            from the manual itself)
-.claude/launch.json       local dev-server config (not needed for deployment)
+AGENTS.md                 notes for an AI agent (or person) continuing the build
 ```
 
 Two files are deliberately **not** committed (see `.gitignore`): `ct-drivers-manual.pdf` and the raw text extraction (`manual_pages.json`, `manual_annotated.txt`) used while writing questions. Those were source material for research, not something meant to be redistributed from this repo — the site only ever ships the original question wording plus a page citation.
